@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Біоадвенткалендар ферментативного каталізу</title>
+<meta name="claude:search" content="Інтерактивний біологічний адвент-календар на грудень 2026: 24 дверцята з ферментами людини, від амілази до ДНК-полімерази, і два біокросенси про температуру тіла тварин та захисне забарвлення. Відкриваєш день, бачиш, де працює фермент, запускаєш реакцію «ключ і замок», шукаєш оптимум pH і температури, розгадуєш біозагадки, вгадуєш тему кросенсу й шукаєш звʼязки між ілюстраціями. Нічне синє тло зі снігом, жаба-науковець, ігри й нагороди. Схоже на навчальний адвент-календар або інтерактивний підручник біології.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@400;600;800&family=Rubik:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sky:#0c2d6e;--deep:#061a44;--gold:#ffd23f;--paper:#fbecc8;--paper2:#f1d8a3;--card:#fff8e6;--ink:#14244a;--muted:#6b5631;--red:#d63a2c;--ok:#23913f;--snow:#eef4ff;--line:#c9a865}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;background:var(--deep)}
+body{margin:0;background:linear-gradient(180deg,#11408f 0,#0a2862 900px,#061a44 100%) var(--deep);color:var(--snow);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,button{font-family:Rubik,system-ui,sans-serif}
+button{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#snow,#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#snow{z-index:0}#fx{z-index:96}
+header,main,section,footer,nav{position:relative;z-index:1}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.garland{height:40px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='40'%3E%3Cpath d='M0 4Q40 24 80 8T160 4' fill='none' stroke='%2312391f' stroke-width='2.5'/%3E%3Cg stroke='%2312391f' stroke-width='1'%3E%3Crect x='19' y='12' width='6' height='5' fill='%23777'/%3E%3Cellipse cx='22' cy='24' rx='5' ry='7.5' fill='%23ffd23f'/%3E%3Crect x='55' y='13' width='6' height='5' fill='%23777'/%3E%3Cellipse cx='58' cy='25' rx='5' ry='7.5' fill='%23ff5a4a'/%3E%3Crect x='97' y='11' width='6' height='5' fill='%23777'/%3E%3Cellipse cx='100' cy='23' rx='5' ry='7.5' fill='%2366d35a'/%3E%3Crect x='133' y='5' width='6' height='5' fill='%23777'/%3E%3Cellipse cx='136' cy='17' rx='5' ry='7.5' fill='%237fc8ff'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 0/160px 40px}
+.hg{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:clamp(12px,3vw,44px);align-items:center}
+#frogbtn{background:none;border:0;padding:0;cursor:pointer;width:100%;display:block}
+#frogbtn svg{width:100%;height:auto;display:block}
+.say{position:relative;margin:6px 0 0;background:var(--paper);color:var(--ink);font:700 23px/1.1 Caveat,cursive;padding:10px 14px;border-radius:16px;text-align:center}
+.say::before{content:"";position:absolute;left:50%;top:-9px;border:10px solid transparent;border-top:0;border-bottom-color:var(--paper);transform:translateX(-50%)}
+.tag{display:inline-block;margin:0 0 12px;background:var(--paper);color:var(--ink);font:800 17px Rubik,sans-serif;padding:6px 14px;border-radius:8px;transform:rotate(2.5deg);box-shadow:0 4px 0 rgba(0,0,0,.3)}
+h1{margin:0;font:800 clamp(34px,5.6vw,52px)/1.05 Rubik,sans-serif;color:var(--gold);text-shadow:0 4px 0 #8a5200,0 10px 22px rgba(0,0,0,.35)}
+.ribbon{display:inline-block;margin:12px 0 0;background:var(--snow);color:var(--ink);font:800 clamp(18px,2.6vw,28px)/1.1 Rubik,sans-serif;padding:8px 18px;border-radius:10px;transform:rotate(-1.5deg);box-shadow:0 5px 0 rgba(0,0,0,.3)}
+.sub{display:block;width:fit-content;margin:14px 0 0;background:var(--gold);color:var(--ink);font:800 clamp(15px,1.8vw,18px)/1.3 Rubik,sans-serif;padding:6px 16px;border-radius:999px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px;max-width:760px}
+.st{background:rgba(255,255,255,.09);border-radius:14px;padding:10px 12px}
+.st b{display:block;font:800 clamp(24px,3vw,32px)/1 Rubik,sans-serif;color:var(--gold)}
+.st span{font-size:14px}
+.st i{display:block;height:6px;border-radius:9px;background:rgba(255,255,255,.16);margin-top:8px;overflow:hidden}
+.st em{display:block;height:100%;width:0;background:var(--gold);transition:width .6s}
+.tools{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+.chips,.opts{display:flex;flex-wrap:wrap;gap:8px}
+.pill{min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid rgba(255,255,255,.35);background:transparent;color:var(--snow);font:600 15px Rubik,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.pill i{width:13px;height:13px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px rgba(255,255,255,.5)}
+.pill[aria-pressed=true]{background:var(--snow);color:var(--ink);border-color:var(--snow)}
+.pill small{font-size:13px;opacity:.75}
+.hint{margin:14px 0 0;font-weight:600}
+.cal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(100px,11.5vw,148px);grid-auto-flow:dense;gap:clamp(8px,1.3vw,16px)}
+.door{position:relative;border:0;padding:0;background:none;perspective:900px;cursor:pointer;border-radius:16px;font:inherit;text-align:center}
+.door.big{grid-column:span 2;grid-row:span 2}.door.wide{grid-column:span 2}
+.in{position:absolute;inset:0;border-radius:16px;background:var(--paper);color:var(--ink);box-shadow:inset 0 0 0 3px var(--line),inset 0 10px 20px rgba(0,0,0,.2);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px;gap:2px}
+.in svg{height:56%;width:auto;max-width:86%}
+.in b{font:600 14px/1.15 Rubik,sans-serif;hyphens:manual}
+.door.big .in b{font-size:clamp(16px,2vw,22px)}
+.dots{display:flex;gap:4px}
+.dots i{width:9px;height:9px;border-radius:50%;background:var(--paper2);box-shadow:inset 0 0 0 1.5px var(--line)}
+.dots i.on{background:var(--gold);box-shadow:inset 0 0 0 1.5px #a87c00}
+.leaf{position:absolute;inset:0;border-radius:16px;background:var(--c);color:var(--t);transform-origin:0 50%;transition:transform .9s cubic-bezier(.3,.7,.2,1);display:grid;place-items:center;box-shadow:inset 0 0 0 3px rgba(255,255,255,.22),inset 0 -8px 0 rgba(0,0,0,.18),0 6px 14px rgba(0,0,0,.35);overflow:hidden}
+.leaf::before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:radial-gradient(circle at 8px 0,#fff 8.5px,transparent 9px) 0 0/16px 14px repeat-x}
+.leaf::after{content:"";position:absolute;right:10px;top:calc(50% - 5px);width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(0,0,0,.18)}
+.num{font:800 clamp(30px,4.2vw,50px)/1 Rubik,sans-serif;text-shadow:0 3px 0 rgba(0,0,0,.22)}
+.door.big .num{font-size:clamp(56px,8vw,100px)}
+.lk{position:absolute;left:10px;bottom:8px;width:20px;height:20px;opacity:.85}
+.door:not(.lock):not(.open):hover .leaf{transform:rotateY(-16deg)}
+.door.open .leaf{transform:rotateY(-80deg);pointer-events:none}
+.door.lock .leaf{background:color-mix(in srgb,var(--c) 55%,#0a1f4d)}
+.door.dim{opacity:.22}
+.door.today{box-shadow:0 0 0 3px var(--gold),0 0 26px rgba(255,210,63,.65)}
+.shake{animation:shake .45s}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+h2.sec{margin:0 0 6px;font:800 clamp(28px,3.6vw,40px)/1.05 Rubik,sans-serif;color:var(--gold)}
+.lead2{margin:0 0 18px;max-width:70ch}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.panel{background:var(--paper);color:var(--ink);border-radius:20px;padding:clamp(16px,2.5vw,26px)}
+.panel h3{margin:0 0 4px;font:800 24px/1.15 Rubik,sans-serif}
+.panel>p{margin:0 0 12px}
+.mcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mb,.cb{min-height:48px;padding:8px 12px;border-radius:12px;border:2px solid var(--line);background:#fff;font:700 15px/1.2 Nunito,sans-serif;color:var(--ink);cursor:pointer;text-align:left}
+.mb.sel{background:var(--gold);border-color:var(--ink)}
+.mb.ok{background:var(--ok);color:#fff;border-color:var(--ok);cursor:default}
+.mb.bad,.cb.bad{border-color:var(--red);animation:shake .4s}
+.mrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:14px}
+.mrow p{margin:0;font-weight:800}
+.btn{min-height:44px;padding:10px 18px;border-radius:12px;border:0;background:var(--gold);color:var(--ink);font:800 16px Rubik,sans-serif;cursor:pointer}
+.btn.ghost{background:transparent;box-shadow:inset 0 0 0 2px currentColor}
+.btn:disabled{opacity:.4;cursor:default}
+.cpick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.cpick button{min-height:44px;padding:6px 12px;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--ink);font:600 14px Rubik,sans-serif;cursor:pointer}
+.cpick button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.cpick button.done::after{content:" ✓"}
+.cpick button:disabled{opacity:.45;cursor:default}
+.seq{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-height:60px;padding:10px;border:2px dashed var(--line);border-radius:14px;background:var(--card)}
+.seq .s{background:var(--ok);color:#fff;padding:6px 10px;border-radius:10px;font-weight:800;font-size:15px}
+.seq .a{color:var(--muted);font-weight:800}
+.seq .ph{color:var(--muted);font-size:15px}
+.pool{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.cmsg{margin:12px 0 0;font-weight:700}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.bd{background:rgba(255,255,255,.08);border-radius:16px;padding:14px 10px;text-align:center}
+.bd svg{width:64px;height:64px}
+.bd b{display:block;font:800 16px/1.2 Rubik,sans-serif;margin-top:4px}
+.bd span{font-size:14px}
+.bd.off{opacity:.5}
+.cert{margin-top:22px;background:var(--paper);color:var(--ink);border-radius:20px;padding:clamp(18px,3vw,32px);border:6px double var(--line);text-align:center}
+.cert h3{margin:0;font:800 clamp(24px,3vw,34px)/1.1 Rubik,sans-serif}
+.cert .who{font:700 clamp(30px,4vw,44px)/1.1 Caveat,cursive;color:var(--red);margin:10px 0}
+.cert input,.cheat input{font:600 16px Nunito,sans-serif;min-height:44px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:#fff;color:var(--ink);width:min(100%,360px)}
+.cbar{height:12px;border-radius:9px;background:var(--paper2);overflow:hidden;max-width:420px;margin:12px auto 0}
+.cbar i{display:block;height:100%;background:var(--ok)}
+.cheat{background:var(--paper);color:var(--ink);border-radius:20px;padding:6px clamp(14px,2.5vw,24px)}
+.cheat summary{cursor:pointer;font:800 20px Rubik,sans-serif;min-height:52px;display:flex;align-items:center}
+.cheat input{margin:6px 0 12px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font:600 14px Rubik,sans-serif;color:var(--muted);border-bottom:2px solid var(--line);padding:8px}
+td{padding:8px;border-bottom:1px solid var(--paper2);vertical-align:top}
+td small{color:var(--muted)}
+.foot{text-align:center;padding-bottom:40px}
+.foot .tl{font:700 clamp(32px,4.4vw,48px)/1.1 Caveat,cursive;color:var(--gold);margin:0}
+.foot p{margin:8px auto 0;max-width:70ch}
+/* modal */
+.ov{position:fixed;inset:0;z-index:50;background:rgba(3,12,34,.76);display:grid;place-items:center;padding:clamp(0px,3vw,32px)}
+.ov[hidden]{display:none}
+.card{width:min(1020px,100%);height:min(880px,100%);background:var(--paper);color:var(--ink);border-radius:22px;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.dhead{background:var(--c);color:var(--t);display:flex;align-items:center;gap:14px;padding:12px clamp(14px,3vw,24px)}
+.med{flex:none;width:58px;height:58px;border-radius:50%;background:var(--paper);color:var(--ink);display:grid;place-items:center;font:800 26px Rubik,sans-serif;box-shadow:inset 0 0 0 3px var(--line)}
+.dt{flex:1}
+.dd{margin:0;font-size:14px;font-weight:800}
+.dhead h2{margin:0;font:800 clamp(24px,4vw,40px)/1.05 Rubik,sans-serif}
+.dnav{display:flex;gap:6px}
+.dnav button{width:44px;height:44px;border-radius:12px;border:0;background:rgba(255,255,255,.24);font:800 26px/1 Rubik,sans-serif;cursor:pointer}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:8px clamp(10px,2vw,20px);background:var(--paper2);scrollbar-width:none}
+.tabs button{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:12px;border:0;background:transparent;color:var(--ink);font:600 15px Rubik,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper)}
+.tabs svg,.fact h3 svg,.think h3 svg{width:22px;height:22px;flex:none}
+.pane{overflow-y:auto;padding:clamp(16px,3vw,28px);overscroll-behavior:contain}
+.dfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px clamp(14px,3vw,24px);border-top:2px solid var(--paper2)}
+.dfoot span{font-weight:800;color:var(--muted);font-size:14px}
+.p0{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(16px,3vw,32px);align-items:center}
+.bigblob svg{width:100%;max-width:380px;display:block;margin:auto}
+.alt{margin:0;color:var(--muted);font-weight:800}
+.who{margin:6px 0 12px;font:800 clamp(21px,2.6vw,28px)/1.2 Rubik,sans-serif}
+.chip{display:inline-block;padding:4px 12px;border-radius:999px;background:var(--paper2);font-weight:800;font-size:14px;margin:0 6px 6px 0}
+.chip.th{background:var(--c);color:var(--t)}
+.fact,.nobox{background:var(--card);border:2px dashed var(--line);border-radius:16px;padding:12px 16px;margin-top:10px}
+.fact h3,.nobox h3,.think h3{display:flex;align-items:center;gap:8px;margin:0 0 4px;font:800 18px Rubik,sans-serif}
+.fact p,.nobox p{margin:0}
+.where{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.where div{background:var(--card);border-radius:14px;padding:12px 14px}
+.where span{font:600 14px Rubik,sans-serif;color:var(--muted)}
+.where p{margin:2px 0 0}
+.maps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+figure{margin:0}
+.maps svg{width:100%;height:auto;display:block;background:var(--card);border-radius:16px}
+figcaption{font:600 14px Rubik,sans-serif;color:var(--muted);margin-top:6px;text-align:center}
+.org,.part{opacity:.3;transition:opacity .3s}
+.org.bl:not(.hi){opacity:.12}
+.org.hi,.part.hi{opacity:1;animation:pul 1.8s ease-in-out infinite}
+@keyframes pul{50%{opacity:.62}}
+.lbl{font:800 14px Nunito,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+.lead{margin:0 0 14px;font-weight:600;max-width:70ch}
+.opts3{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:12px}
+.sb{display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;font:700 16px Nunito,sans-serif;color:var(--ink);cursor:pointer}
+.sb svg{width:28px;height:28px;flex:none}
+.sb.bad{border-color:var(--red);background:#fde2de;animation:shake .4s}
+.sb.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.stagebox svg{width:100%;max-width:660px;display:block;margin:0 auto;background:var(--card);border-radius:16px}
+.tl{font:800 14px Nunito,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+#enz{transform-box:fill-box;transform-origin:50% 60%}
+#enz.clamp{animation:clamp .7s ease-in-out}
+@keyframes clamp{40%{transform:scale(1.06,.92)}70%{transform:scale(.97,1.03)}}
+.rmsg{min-height:1.6em;text-align:center;font-weight:700;margin:12px 0}
+.eq{margin:0;font:600 clamp(17px,2.2vw,21px)/1.35 Rubik,sans-serif;text-align:center;background:var(--ink);color:var(--paper);padding:14px;border-radius:14px}
+.cd{text-align:center;margin:8px 0 0;color:var(--muted);font-weight:600}
+.why{margin:0;font:600 clamp(20px,2.4vw,25px)/1.35 Rubik,sans-serif;max-width:62ch}
+.inch{margin:16px 0 0}
+.dl{border:0;background:var(--gold);color:var(--ink);font:800 15px Nunito,sans-serif;padding:1px 8px;border-radius:8px;cursor:pointer;min-height:28px}
+.lab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,3vw,28px)}
+.ctl label{display:block;font:600 16px Rubik,sans-serif;margin-top:6px}
+.ctl input[type=range]{width:100%;height:36px;accent-color:var(--red)}
+.pre{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 12px}
+.pre button{min-height:44px;padding:6px 10px;border-radius:10px;border:2px solid var(--line);background:#fff;color:var(--ink);font:600 14px Rubik,sans-serif;cursor:pointer}
+.env{margin:4px 0 0}
+.mon{text-align:center;background:var(--card);border-radius:16px;padding:12px}
+.mon svg{width:min(100%,210px);height:auto}
+.mon svg circle{transform:translate(calc(var(--d,0)*var(--dx)*1px),calc(var(--d,0)*var(--dy)*1px));transition:transform .5s}
+.actv{margin:0;font:800 16px Rubik,sans-serif}
+.actv b{font-size:48px;line-height:1}
+.gauge{height:14px;border-radius:9px;background:var(--paper2);overflow:hidden;margin:8px 0}
+.gauge i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s,background .3s}
+.labmsg{margin:6px 0 0;font-weight:700;min-height:3em}
+.charts{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ch{width:100%;display:block;background:var(--card);border-radius:14px}
+.note{grid-column:1/-1;margin:0;color:var(--muted);font-size:14px}
+.qq{margin:0 0 14px;font:800 clamp(21px,2.6vw,27px)/1.25 Rubik,sans-serif;max-width:60ch}
+.qo{display:grid;gap:10px}
+.qo button{display:flex;gap:12px;align-items:center;text-align:left;min-height:54px;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:#fff;font:600 16px/1.35 Nunito,sans-serif;color:var(--ink);cursor:pointer}
+.qo i{flex:none;width:32px;height:32px;border-radius:50%;background:var(--paper2);display:grid;place-items:center;font:800 16px Rubik,sans-serif;font-style:normal}
+.qo button.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.qo button.ok i{background:#fff;color:var(--ok)}
+.qo button.bad{background:#fde2de;border-color:var(--red);color:#7a1a12;animation:shake .4s}
+.qo button:disabled{cursor:default}
+.exp{margin-top:12px;background:#dff3e3;border-radius:14px;padding:12px 16px}
+.qmsg{min-height:1.5em;font-weight:700;margin:10px 0 0;color:#9b2318}
+.think{margin-top:18px;background:var(--ink);color:var(--paper);border-radius:16px;padding:16px 18px}
+.think p{margin:6px 0 12px}
+.think .dl{background:var(--gold)}
+.toast{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom,0px));transform:translate(-50%,160%);z-index:97;display:flex;align-items:center;gap:10px;background:var(--paper);color:var(--ink);border-radius:18px;padding:6px 16px 6px 6px;box-shadow:0 12px 30px rgba(0,0,0,.45);width:max-content;max-width:min(560px,calc(100% - 32px));transition:transform .35s;font-weight:700}
+.toast.on{transform:translate(-50%,0)}
+.toast svg{width:56px;height:56px;flex:none}
+.toast p{margin:0}
+.bob{animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px)}}
+.kpick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.kwrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:start}
+.kgrid{display:grid;grid-template-columns:minmax(0,1fr) 42px minmax(0,1fr) 42px minmax(0,1fr);grid-template-rows:auto 42px auto 42px auto}
+.kc{position:relative;border:0;padding:8px 8px 10px;border-radius:18px;background:var(--paper);color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;text-align:center;box-shadow:0 6px 0 rgba(0,0,0,.28);transition:transform .2s,box-shadow .2s}
+.kc svg{width:100%;height:auto;display:block;border-radius:12px}
+.kt{font:600 15px/1.2 Rubik,sans-serif;hyphens:manual}
+.kc .kn{position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font:800 14px Rubik,sans-serif;box-shadow:0 0 0 2px var(--paper)}
+.kc.mid{background:var(--gold)}
+.kc.on{box-shadow:0 0 0 4px var(--gold),0 6px 0 rgba(0,0,0,.28);transform:translateY(-3px)}
+.kc.mid.on{box-shadow:0 0 0 4px #fff,0 6px 0 rgba(0,0,0,.28)}
+.kc.pk{box-shadow:0 0 0 5px #7fc8ff,0 6px 0 rgba(0,0,0,.28);transform:translateY(-3px)}
+.kc.bad{animation:shake .4s}
+.kc.rev{animation:pop .6s}
+@keyframes pop{40%{transform:scale(1.1)}}
+.kx{position:relative;display:grid;place-items:center}
+.kx.h::before{content:"";position:absolute;left:-6px;right:-6px;top:50%;margin-top:-1.5px;border-top:3px dashed rgba(255,255,255,.45)}
+.kx.v::before{content:"";position:absolute;top:-6px;bottom:-6px;left:50%;margin-left:-1.5px;border-left:3px dashed rgba(255,255,255,.45)}
+.kx.done::before{border-style:solid;border-color:#6ee07a}
+.kl{position:relative;z-index:1;width:36px;height:36px;padding:0;border-radius:50%;border:2px solid var(--paper);background:#0c2d6e;color:var(--paper);font:800 17px Rubik,sans-serif;cursor:pointer;display:grid;place-items:center}
+.kl::after{content:"";position:absolute;inset:-6px}
+.kl.done{background:var(--ok);border-color:#c8f5d0;color:#fff}
+.kl.sel{background:var(--gold);color:var(--ink);border-color:#fff}
+.kside{background:var(--paper);color:var(--ink);border-radius:20px;padding:clamp(16px,2.5vw,24px)}
+.kside h3{margin:0 0 6px;font:800 clamp(20px,2.2vw,24px)/1.2 Rubik,sans-serif}
+.kside>p{margin:6px 0}
+.kopts{display:grid;gap:8px;margin:12px 0}
+.kopts button{text-align:left;min-height:48px;padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink);font:600 16px/1.3 Nunito,sans-serif;cursor:pointer}
+.kopts button.bad{border-color:var(--red);background:#fde2de;animation:shake .4s}
+.kmode{display:flex;gap:6px;background:var(--paper2);padding:4px;border-radius:14px;margin:12px 0}
+.kmode button{flex:1;min-height:44px;border:0;border-radius:10px;background:transparent;color:var(--ink);font:600 15px Rubik,sans-serif;cursor:pointer}
+.kmode button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.kbox{background:var(--card);border-radius:14px;padding:14px 16px;margin:12px 0 0}
+.kbox p{margin:6px 0 0}
+.kq{font:600 18px/1.35 Rubik,sans-serif}
+.kbox .kq{margin:0}
+.kpair{display:inline-block;background:var(--gold);border-radius:8px;padding:0 8px;margin-right:8px;font-weight:800}
+.kchip{display:inline-block;padding:2px 10px;border-radius:999px;color:#fff;font:600 13px/1.6 Rubik,sans-serif;margin-left:8px;vertical-align:2px}
+.kans{font-size:17px}
+.kdesc{margin:10px 0 0;font:600 18px/1.4 Rubik,sans-serif;background:var(--ink);color:var(--paper);border-radius:14px;padding:14px 16px}
+.kmsg{min-height:1.5em;font-weight:700;margin:10px 0 0}
+.kbar{height:10px;border-radius:9px;background:var(--paper2);overflow:hidden;margin-top:6px}
+.kbar i{display:block;height:100%;background:var(--ok);transition:width .4s}
+.kall{margin-top:14px}
+.kall summary{cursor:pointer;font:600 16px Rubik,sans-serif;min-height:44px;display:flex;align-items:center}
+.kall ul{padding-left:18px;margin:0}
+.kall li{margin:6px 0}
+@media(max-width:900px){.kwrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.kgrid{grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr) 30px minmax(0,1fr);grid-template-rows:auto 30px auto 30px auto}.kc{padding:5px 5px 8px;border-radius:14px;gap:4px}.kc svg{border-radius:9px}.kt{font-size:13px}.kc .kn{width:22px;height:22px;font-size:12px}.kl{width:28px;height:28px;font-size:14px}.kx.h::before{left:-4px;right:-4px}.kx.v::before{top:-4px;bottom:-4px}}
+@media(max-width:900px){.cal{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(96px,19vw,140px)}.g2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.p0,.lab,.maps,.where,.charts{grid-template-columns:minmax(0,1fr)}.bigblob svg{max-width:260px}}
+@media(max-width:600px){.hg{grid-template-columns:96px minmax(0,1fr)}.say{display:none}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ov{padding:0}.card{border-radius:0;height:100%}.dhead{flex-wrap:wrap;gap:10px}.dnav{order:-1;width:100%;justify-content:flex-end;margin-bottom:-6px}.med{width:48px;height:48px;font-size:22px}.tabs span{font-size:14px}}
+@media(max-width:540px){.cal{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:108px}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--paper2)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--muted);font-weight:800}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="garland" aria-hidden="true"></div>
+
+<header class="band">
+  <div class="wrap hg">
+    <div>
+      <button type="button" id="frogbtn" aria-label="Жаба-науковець: натисни, щоб почути факт про ферменти"></button>
+      <p class="say" id="say">Маленькі молекулярні працівники, від яких залежить велике життя!</p>
+    </div>
+    <div>
+      <p class="tag">Грудень 2026</p>
+      <h1>Біо&shy;адвент&shy;календар</h1>
+      <p class="ribbon">ферментативного каталізу</p>
+      <p class="sub">24 дні · 24 ферменти · 24 відкриття</p>
+      <div class="stats">
+        <div class="st"><b id="s-open">0</b><span>з 24 дверцят відкрито</span><i><em id="b-open"></em></i></div>
+        <div class="st"><b id="s-q">0</b><span>біозагадок розгадано</span><i><em id="b-q"></em></i></div>
+        <div class="st"><b id="s-star">0</b><span>зірок лабораторії</span><i><em id="b-star"></em></i></div>
+        <div class="st"><b id="s-pts">0</b><span>балів з 144</span><i><em id="b-pts"></em></i></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="band" style="padding-block:0" aria-label="Фільтри календаря">
+  <div class="wrap">
+    <div class="tools">
+      <div class="chips" id="chips" role="group" aria-label="Тема"></div>
+      <div class="opts">
+        <button type="button" class="pill" id="tokr">Біокросенси ↓</button>
+        <button type="button" class="pill" id="sortbtn">Порядок: як у календарі</button>
+        <button type="button" class="pill" id="teach" aria-pressed="false">Режим вчителя</button>
+        <button type="button" class="pill" id="snd" aria-pressed="true">Звук</button>
+      </div>
+    </div>
+    <p class="hint" id="hint"></p>
+  </div>
+</nav>
+
+<main class="band">
+  <div class="wrap"><div class="cal" id="cal"></div></div>
+</main>
+
+<section class="band" id="krosens">
+  <div class="wrap">
+    <h2 class="sec">Біокросенси</h2>
+    <p class="lead2">Кросенс — головоломка з девʼяти картинок: кожна повʼязана із сусідніми по горизонталі й вертикалі, а центральна розкриває тему. Спершу вгадай тему, потім шукай звʼязки.</p>
+    <div class="kpick" id="kpick" role="group" aria-label="Кросенс"></div>
+    <div class="kwrap"><div class="kgrid" id="kgrid"></div><aside class="kside" id="kside" aria-live="polite"></aside></div>
+  </div>
+</section>
+
+<section class="band" id="games">
+  <div class="wrap">
+    <h2 class="sec">Ферментні ігри</h2>
+    <p class="lead2">Перевір, що запамʼяталося з уже відкритих днів.</p>
+    <div class="g2">
+      <article class="panel">
+        <h3>Ключ до замка</h3>
+        <p>Зʼєднай фермент з його субстратом: натисни фермент ліворуч, потім субстрат праворуч.</p>
+        <div id="match"></div>
+      </article>
+      <article class="panel">
+        <h3>Збери ланцюжок</h3>
+        <p>Ферменти працюють конвеєром. Обери шлях і натискай ферменти в правильному порядку.</p>
+        <div class="cpick" id="cpick" role="group" aria-label="Метаболічний шлях"></div>
+        <div id="chain"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="awards">
+  <div class="wrap">
+    <h2 class="sec">Нагороди</h2>
+    <p class="lead2">Відкривай дні, запускай реакції, шукай оптимуми й розгадуй загадки.</p>
+    <div class="badges" id="badges"></div>
+    <div class="cert" id="cert"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <details class="cheat">
+      <summary>Шпаргалка: усі 24 ферменти (спойлери!)</summary>
+      <label for="q" style="font-weight:800;display:block">Пошук</label>
+      <input id="q" type="search" placeholder="Фермент, орган, субстрат…">
+      <div class="scroll"><table class="stack" id="tbl"><thead><tr><th>№</th><th>Фермент</th><th>Де працює</th><th>Реакція</th></tr></thead><tbody></tbody></table></div>
+    </details>
+  </div>
+</section>
+
+<footer class="band foot">
+  <p class="tl">Відкривай. Досліджуй. Розумій!</p>
+  <p>Ферментативний каталіз — основа життя.</p>
+  <p style="font-size:14px;opacity:.8">Значення pH-оптимумів і модель активності в лабораторії наближені й спрощені для навчання. Прогрес зберігається лише в цьому браузері.</p>
+</footer>
+
+<div class="ov" id="ov" hidden>
+  <div class="card" id="card" role="dialog" aria-modal="true" aria-labelledby="ct">
+    <div class="dhead" id="dh"></div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Розділи картки"></div>
+    <div class="pane" id="pane" role="tabpanel" tabindex="-1"></div>
+    <div class="dfoot">
+      <button type="button" class="btn ghost" id="prevt">← Назад</button>
+      <span id="tpos"></span>
+      <button type="button" class="btn" id="nextt">Далі →</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="tfrog"></span><p></p></div>
+
+<script>
+{
+/* ---------- дані: 24 ферменти ---------- */
+const D=[
+{n:1,nm:"Амілаза",sh:"Амілаза",al:"α-амілаза (у слині її колись називали птіаліном)",cl:"Гідролаза",ec:"КФ 3.2.1.1",th:"dig",
+wh:"Перший фермент, який зустрічає їжу: починає розщеплювати крохмаль ще в роті.",
+fa:"У людей, чиї предки їли багато крохмалистої їжі, часто більше копій гена слинної амілази AMY1, а отже й більше ферменту в слині.",
+o:"Ротова порожнина (слинні залози) та підшлункова залоза → дванадцятипала кишка",t:"Залозистий епітелій слинних залоз; ацинуси підшлункової залози",c:"Виділяється з секреторних гранул і працює поза клітиною: у слині та в просвіті кишки",
+b:["mouth","pancreas","gut"],k:["ves","lumen"],s:["Крохмаль","H₂O"],p:["Мальтоза","Декстрини"],
+cd:"Розриває α-1,4-глікозидні звʼязки; активатор — іони Cl⁻",
+why:"Крохмаль — головне джерело глюкози в раціоні, але його молекули завеликі, щоб всмоктатися. Амілаза ріже їх на короткі фрагменти, з яких мальтаза (день 2) зробить глюкозу.",
+no:"У кислому шлунку слинна амілаза зупиняється, а естафету підхоплює амілаза підшлункової залози в кишківнику.",
+ph:6.8,env:"слина, pH ≈ 6,8",dis:["Лактоза","Тригліцерид"],
+q:"Чому шматочок хліба стає солодкуватим, якщо довго його жувати?",a:["Амілаза слини розщеплює крохмаль до солодкої мальтози","У хлібі є цукор, що вивільняється лише при жуванні","Слина сама містить багато глюкози","Пепсин перетравлює білки хліба на цукри"],
+x:"Мальтоза — дисахарид, і він солодкий на смак. Тож солодкість у роті — відчутний результат роботи ферменту.",
+tq:"Чому слинна амілаза перестає працювати, коли їжа потрапляє в шлунок?",ta:"У шлунку pH ≈ 1,5–2. За такої кислотності змінюються заряди амінокислот в активному центрі, фермент втрачає форму й активність."},
+{n:2,nm:"Мальтаза",sh:"Мальтаза",al:"α-глюкозидаза (комплекс мальтаза-глюкоамілаза)",cl:"Гідролаза",ec:"КФ 3.2.1.20",th:"dig",
+wh:"Фінішер перетравлення крохмалю: перетворює мальтозу на глюкозу, яку вже можна всмоктати.",
+fa:"Мальтаза не плаває в просвіті кишки, а вбудована в мембрану мікроворсинок. Тому таке травлення називають пристінковим, або мембранним.",
+o:"Тонкий кишківник (переважно порожня кишка)",t:"Епітелій ворсинок слизової оболонки",c:"Щіточкова облямівка: мембрана мікроворсинок ентероцитів, активний центр повернутий у просвіт",
+b:["gut"],k:["brush"],s:["Мальтоза","H₂O"],p:["Глюкоза","Глюкоза"],eq:"Мальтоза + H₂O → 2 глюкози",
+cd:"Гідроліз α-1,4-глікозидного звʼязку дисахариду",
+why:"Всмоктуватися в кров можуть лише моносахариди. Без мальтази крохмаль з їжі застряг би на стадії дисахаридів.",
+no:"Нестача дисахаридаз спричиняє бродіння цукрів у товстій кишці: здуття, біль, діарею.",
+ph:6.5,env:"поверхня ентероцитів, pH ≈ 6,5",dis:["Сахароза","Лактоза"],
+q:"Що утворюється з однієї молекули мальтози під дією мальтази?",a:["Дві молекули глюкози","Глюкоза і фруктоза","Глюкоза і галактоза","Дві молекули фруктози"],
+x:"Мальтоза складається з двох залишків глюкози. Глюкоза + фруктоза — це сахароза (день 3), а глюкоза + галактоза — лактоза (день 4).",
+tq:"Чому мальтаза не розщеплює лактозу, хоча обидві молекули — дисахариди майже однакового розміру?",ta:"Активний центр розпізнає не розмір, а точну будову: які моносахариди і який звʼязок (α чи β). У лактози β-звʼязок і галактоза, тож «ключ» не підходить до «замка»."},
+{n:3,nm:"Сахараза",sh:"Сахараза",al:"комплекс сахараза-ізомальтаза",cl:"Гідролаза",ec:"КФ 3.2.1.48",th:"dig",
+wh:"Розщеплює звичайний харчовий цукор — сахарозу.",
+fa:"Бджоли додають до нектару фермент зі схожою дією (інвертазу), тому мед — це переважно суміш глюкози й фруктози.",
+o:"Тонкий кишківник",t:"Епітелій ворсинок",c:"Щіточкова облямівка ентероцитів (мембрана мікроворсинок)",
+b:["gut"],k:["brush"],s:["Сахароза","H₂O"],p:["Глюкоза","Фруктоза"],
+cd:"Гідроліз α-1,2-глікозидного звʼязку; ізомальтазна частина розщеплює ще й точки розгалуження крохмалю (α-1,6)",
+why:"Сахароза — найпоширеніший цукор у раціоні: фрукти, солодощі, напої. Без сахарази організм не отримав би з неї ні глюкози, ні фруктози.",
+no:"Вроджена недостатність сахарази-ізомальтази: після солодкого — діарея та здуття, бо цукор бродить у товстій кишці.",
+ph:6,env:"поверхня ентероцитів, pH ≈ 6",dis:["Мальтоза","Целюлоза"],
+q:"Бджоли додають до нектару фермент, схожий за дією на сахаразу. Що відбувається із сахарозою нектару?",a:["Розщеплюється на глюкозу і фруктозу","Перетворюється на крохмаль","Розщеплюється на дві молекули глюкози","Окиснюється до CO₂ і води"],
+x:"Тому мед такий солодкий: фруктоза солодша за сахарозу, а суміш глюкози з фруктозою довше не кристалізується.",
+tq:"Чому людям з діабетом радять стежити не лише за цукром у чаї, а й за солодкими фруктами?",ta:"Фрукти містять сахарозу, глюкозу й фруктозу. Сахараза швидко вивільняє із сахарози глюкозу, і її рівень у крові зростає."},
+{n:4,nm:"Лактаза",sh:"Лактаза",al:"лактаза-флоризингідролаза (β-галактозидаза)",cl:"Гідролаза",ec:"КФ 3.2.1.108",th:"dig",
+wh:"Фермент молока: розщеплює молочний цукор лактозу.",
+fa:"У більшості дорослих людей світу активність лактази після дитинства падає. Її збереження в дорослих — генетична мутація, що поширилася разом із молочним тваринництвом.",
+o:"Тонкий кишківник (переважно порожня кишка)",t:"Епітелій ворсинок",c:"Щіточкова облямівка ентероцитів",
+b:["gut"],k:["brush"],s:["Лактоза","H₂O"],p:["Глюкоза","Галактоза"],
+cd:"Гідроліз β-1,4-глікозидного звʼязку",
+why:"Для немовляти лактоза — головний вуглевод молока, а лактаза — ключ до цієї енергії.",
+no:"Непереносимість лактози: нерозщеплена лактоза доходить до товстої кишки, де її зброджують бактерії. Наслідок — гази, здуття, діарея.",
+ph:6,env:"поверхня ентероцитів, pH ≈ 6",dis:["Сахароза","Мальтоза"],
+q:"Чому в людей з непереносимістю лактози після склянки молока здувається живіт?",a:["Нерозщеплену лактозу зброджують бактерії товстої кишки з утворенням газів","Лактоза перетворюється в кишці на крохмаль","Пепсин згортає молоко в щільні грудки","Лактаза в них працює надто активно"],
+x:"Без лактази дисахарид не всмоктується і стає їжею для бактерій. Допомагає безлактозне молоко (лактозу в ньому вже розщепили ферментом) або таблетки лактази.",
+tq:"Чому кефір і твердий сир люди з непереносимістю лактози часто їдять без проблем?",ta:"Молочнокислі бактерії під час бродіння вже використали більшу частину лактози, а у твердих сирах її майже не лишається."},
+{n:5,nm:"Ліпаза",sh:"Ліпаза",al:"панкреатична тригліцеридліпаза",cl:"Гідролаза",ec:"КФ 3.1.1.3",th:"dig",
+wh:"Головний фермент перетравлення жирів.",
+fa:"Ліпаза працює на межі води й жиру: їй потрібні жовч, що дробить жир на крапельки, і білок-помічник коліпаза, який закріплює фермент на поверхні краплі.",
+o:"Підшлункова залоза → дванадцятипала кишка",t:"Ацинуси екзокринної частини підшлункової залози",c:"Зберігається в зимогенових гранулах; працює в просвіті кишки на поверхні жирових крапель",
+b:["pancreas","gut"],k:["ves","lumen"],s:["Тригліцерид","H₂O"],p:["Моногліцерид","Жирні кислоти"],
+cd:"Відщеплює жирні кислоти в положеннях 1 і 3; потребує жовчі й коліпази",
+why:"Жири — найкалорійніша їжа і джерело жиророзчинних вітамінів A, D, E, K. Всмоктуються вони лише після розщеплення ліпазою.",
+no:"При нестачі ліпази (наприклад, при хронічному панкреатиті) жир виходить неперетравленим, а організму бракує жиророзчинних вітамінів.",
+ph:8,env:"дванадцятипала кишка, pH ≈ 7,5–8",dis:["Крохмаль","Білки"],
+q:"Навіщо ліпазі жовч, якщо в жовчі немає травних ферментів?",a:["Жовчні кислоти емульгують жир і збільшують площу, на якій працює ліпаза","Жовч сама розщеплює жири до гліцеролу","Жовч підкислює вміст кишки","Жовч перетворює неактивну ліпазу на активну"],
+x:"Велика крапля жиру має малу поверхню. Емульгування дробить її на тисячі дрібних крапельок, і ліпаза отримує набагато більше робочого місця.",
+tq:"Чому після видалення жовчного міхура радять їсти жирне маленькими порціями?",ta:"Жовч більше не накопичується, а надходить невеликим постійним потоком. Велику порцію жиру вона не встигає емульгувати, і ліпаза працює неефективно."},
+{n:6,nm:"Фосфоліпаза A₂",sh:"Фосфо\u00adліпаза A₂",al:"PLA₂",cl:"Гідролаза",ec:"КФ 3.1.1.4",th:"dig",
+wh:"Розрізає фосфоліпіди — будівельні молекули клітинних мембран.",
+fa:"Фосфоліпаза A₂ — один з головних компонентів отрути бджіл і багатьох змій: вона пошкоджує мембрани клітин жертви.",
+o:"Підшлункова залоза → тонкий кишківник; внутрішньоклітинні форми — майже в усіх тканинах",t:"Ацинуси підшлункової залози; мембрани клітин різних тканин",c:"Травна форма працює в просвіті кишки; внутрішньоклітинна — на мембранах клітини",
+b:["pancreas","gut"],k:["lumen","mem"],s:["Фосфоліпід","H₂O"],p:["Лізофосфоліпід","Жирна кислота"],
+cd:"Відщеплює жирну кислоту в положенні sn-2; потребує Ca²⁺",
+why:"Перетравлює фосфоліпіди їжі. А всередині клітин вивільняє арахідонову кислоту — сировину для простагландинів, сигнальних молекул запалення й болю.",
+no:"Травна фосфоліпаза виробляється неактивною і вмикається лише в кишці, коли трипсин (день 10) відрізає від неї короткий пептид.",
+ph:8,env:"тонкий кишківник, pH ≈ 8",dis:["Тригліцерид","Лактоза"],
+q:"Чому укус бджоли так болить і запалюється?",a:["Фосфоліпаза A₂ з отрути руйнує мембрани й вивільняє арахідонову кислоту — сировину для медіаторів запалення","Отрута містить амілазу, яка розщеплює крохмаль шкіри","Фермент отрути синтезує ДНК у шкірі","Отрута блокує АТФ-синтазу в мʼязах"],
+x:"Ферменти отрути — це зброя з тих самих молекулярних інструментів, що й наші травні ферменти.",
+tq:"Чому фосфоліпаза A₂ підшлункової залози виробляється в неактивній формі?",ta:"Інакше вона розщеплювала б мембрани власних клітин залози. Активною вона стає вже в просвіті кишки."},
+{n:7,nm:"Ацетил-КоА-карбоксилаза",sh:"АКК",al:"АКК",cl:"Лігаза",ec:"КФ 6.4.1.2",th:"met",
+wh:"Перший і головний регуляторний крок синтезу жирних кислот.",
+fa:"Продукт АКК, малоніл-КоА, водночас блокує надходження жирних кислот у мітохондрії. Так клітина не синтезує й не спалює жир одночасно.",
+o:"Печінка, жирова тканина, молочна залоза під час лактації",t:"Гепатоцити, адипоцити",c:"Цитоплазма (цитозоль)",
+b:["liver","fat"],k:["cyto"],s:["Ацетил-КоА","CO₂","АТФ"],p:["Малоніл-КоА","АДФ","Фн|Фосфат"],
+cd:"Кофермент — біотин (вітамін B₇); вмикають цитрат та інсулін, гальмують глюкагон і пальмітоїл-КоА",
+why:"Визначає, чи перетворюватиме організм надлишок вуглеводів на жир. Інсулін фермент вмикає, а голод і фізичне навантаження вимикають.",
+no:"Цитрат, що виходить з мітохондрій (день 20), — сигнал достатку, який вмикає АКК.",
+ph:7.4,env:"цитоплазма, pH ≈ 7,2",dis:["Глюкоза","Піруват"],
+q:"Який вітамін потрібен ацетил-КоА-карбоксилазі, щоб приєднати CO₂ до ацетил-КоА?",a:["Біотин (вітамін B₇)","Аскорбінова кислота (вітамін C)","Кальциферол (вітамін D)","Ретинол (вітамін A)"],
+x:"Біотин ковалентно прикріплений до ферменту і працює як рухлива рука, що переносить карбоксильну групу.",
+tq:"Чому надлишок цитрату в цитоплазмі вмикає синтез жиру?",ta:"Багато цитрату означає, що мітохондрії вже «наситилися» енергією, а ацетил-КоА в надлишку. Його вигідно запасти у вигляді жиру."},
+{n:8,nm:"Синтаза жирних кислот",sh:"Синтаза ЖК",al:"СЖК",cl:"Мультиферментний комплекс",ec:"КФ 2.3.1.85",th:"met",
+wh:"Молекулярний конвеєр, що збирає жирну кислоту по два атоми вуглецю.",
+fa:"У людини всі потрібні активності (шість ферментних доменів і ацилпереносний білок) розташовані в одному величезному поліпептиді, а ланцюг, що росте, переносить від центру до центру гнучка «рука».",
+o:"Печінка, жирова тканина, молочна залоза",t:"Гепатоцити, адипоцити, епітелій молочної залози",c:"Цитоплазма",
+b:["liver","fat"],k:["cyto"],s:["Малоніл-КоА","Ацетил-КоА","НАДФН"],p:["Пальмітат","CO₂","НАДФ⁺"],
+eq:"Ацетил-КоА + 7 малоніл-КоА + 14 НАДФН + 14 H⁺ → пальмітат (C₁₆) + 7 CO₂ + 14 НАДФ⁺ + 8 КоА + 6 H₂O",
+cd:"Сім циклів подовження ланцюга по 2 атоми вуглецю",
+why:"Пальмітинова кислота — основа тригліцеридів (запас енергії) і фосфоліпідів (мембрани). Так надлишок глюкози перетворюється на жир.",
+no:"Активність синтази жирних кислот підвищена в багатьох пухлинах, тому її вивчають як мішень протиракових ліків.",
+ph:7,env:"цитоплазма, pH ≈ 7,2",dis:["Глюкоза","Лактат"],
+q:"Скільки атомів вуглецю додає синтаза жирних кислот до ланцюга за один цикл?",a:["2","1","3","16"],
+x:"Малоніл-КоА має 3 атоми C, але один відходить у вигляді CO₂. Сім циклів по 2 атоми + 2 атоми стартового ацетил-КоА = 16 атомів пальмітату.",
+tq:"Навіщо синтазі жирних кислот НАДФН?",ta:"Синтез жирної кислоти — відновний процес: у кожному циклі кетогрупа відновлюється до CH₂. Донор електронів — НАДФН."},
+{n:9,nm:"Пепсин",sh:"Пепсин",al:"пепсин A, аспартатна протеаза",cl:"Гідролаза (ендопептидаза)",ec:"КФ 3.4.23.1",th:"dig",
+wh:"Фермент, що любить кислоту: починає перетравлювати білки в шлунку.",
+fa:"Пепсин — один із перших ферментів, які отримали в чистому кристалічному вигляді (Нортроп, 1930). Це допомогло довести, що ферменти — білки.",
+o:"Шлунок",t:"Слизова оболонка шлунка: головні клітини фундальних залоз",c:"Виділяється як пепсиноген із секреторних гранул; працює в просвіті шлунка",
+b:["stomach"],k:["ves","lumen"],s:["Білки","H₂O"],p:["Поліпептид","Поліпептид"],eq:"Білки + H₂O → поліпептиди",
+cd:"Ріже пептидні звʼязки всередині ланцюга, переважно біля ароматичних амінокислот; пепсиноген активує HCl",
+why:"Розрізає великі білки їжі на коротші поліпептиди, які далі доріжуть ферменти кишківника.",
+no:"У кишківнику (pH ≈ 8) пепсин швидко втрачає активність, і це добре: він не пошкоджує стінки кишки.",
+ph:2,env:"шлунковий сік, pH ≈ 1,5–2",dis:["Крохмаль","Тригліцерид"],
+q:"Чому пепсин не перетравлює стінку власного шлунка?",a:["Він виділяється як неактивний пепсиноген, а слизова вкрита захисним слизом з бікарбонатом","Пепсин взагалі не діє на білки людини","Стінка шлунка не містить білків","Пепсин починає працювати тільки в кишківнику"],
+x:"Профермент плюс слизово-бікарбонатний барʼєр — подвійний захист. Коли барʼєр порушується (наприклад, через Helicobacter pylori), утворюються виразки.",
+tq:"Навіщо шлунку соляна кислота, якщо білки розщеплює пепсин?",ta:"HCl перетворює пепсиноген на пепсин, створює для нього оптимальний pH, денатурує білки їжі (так їх легше різати) і вбиває багато мікробів."},
+{n:10,nm:"Трипсин",sh:"Трипсин",al:"серинова протеаза",cl:"Гідролаза (ендопептидаза)",ec:"КФ 3.4.21.4",th:"dig",
+wh:"Головний вмикач травних ферментів підшлункової залози.",
+fa:"Трипсин активує не лише себе, а й хімотрипсин, еластазу, карбоксипептидази та фосфоліпазу A₂ — справжній каскад.",
+o:"Підшлункова залоза → дванадцятипала кишка",t:"Ацинуси підшлункової залози",c:"Трипсиноген зберігається в зимогенових гранулах; у просвіті кишки його активує ентеропептидаза",
+b:["pancreas","gut"],k:["ves","lumen"],s:["Поліпептид","H₂O"],p:["Пептид","Пептид"],eq:"Поліпептид + H₂O → коротші пептиди",
+cd:"Ріже після лізину й аргініну (позитивно заряджених амінокислот)",
+why:"Продовжує розщеплення білків, розпочате пепсином (день 9), і запускає активацію інших протеаз.",
+no:"Передчасна активація трипсину всередині підшлункової залози — одна з причин гострого панкреатиту.",
+ph:8,env:"дванадцятипала кишка, pH ≈ 8",dis:["Мальтоза","Фосфоліпід"],
+q:"Що станеться, якщо трипсин активується ще всередині підшлункової залози?",a:["Почне перетравлювати саму залозу — розвинеться гострий панкреатит","Нічого: трипсин не діє на власні тканини","Підшлункова почне виробляти більше інсуліну","Трипсин перетвориться на пепсин"],
+x:"Тому залоза має запобіжники: неактивний трипсиноген і спеціальний білок-інгібітор трипсину.",
+tq:"Чому трипсин ріже саме після лізину й аргініну?",ta:"На дні його «кишені» специфічності є негативно заряджений аспартат. Він притягує позитивно заряджені бічні ланцюги лізину й аргініну."},
+{n:11,nm:"Хімотрипсин",sh:"Хімо\u00adтрипсин",al:"серинова протеаза",cl:"Гідролаза (ендопептидаза)",ec:"КФ 3.4.21.1",th:"dig",
+wh:"Ножиці для ароматичних амінокислот.",
+fa:"Хімотрипсин — модельний фермент біохімії: на ньому вивчили каталітичну тріаду серин–гістидин–аспартат, яку потім знайшли в сотнях інших ферментів.",
+o:"Підшлункова залоза → тонкий кишківник",t:"Ацинуси підшлункової залози",c:"Хімотрипсиноген у зимогенових гранулах; у просвіті кишки його активує трипсин",
+b:["pancreas","gut"],k:["ves","lumen"],s:["Поліпептид","H₂O"],p:["Пептид","Пептид"],eq:"Поліпептид + H₂O → коротші пептиди",
+cd:"Ріже після фенілаланіну, тирозину й триптофану",
+why:"Разом з трипсином і еластазою дробить поліпептиди на короткі пептиди. Різні ножиці ріжуть у різних місцях, тому білок розбирається швидше.",
+no:"Аналіз хімотрипсину в калі використовують, щоб оцінити, як працює підшлункова залоза.",
+ph:8,env:"тонкий кишківник, pH ≈ 8",dis:["Сахароза","Глікоген"],
+q:"Трипсин і хімотрипсин майже однакові за будовою, але ріжуть білки в різних місцях. Що це визначає?",a:["Форма і заряд «кишені» специфічності в активному центрі","Температура тіла","Кількість молекул ферменту","Колір білка, який перетравлюється"],
+x:"У хімотрипсину кишеня глибока й гідрофобна: туди влазять великі ароматичні кільця.",
+tq:"Навіщо травленню кілька протеаз з різною специфічністю?",ta:"Кожна створює нові кінці ланцюгів для інших ферментів, зокрема для пептидаз (день 12). Разом вони розбирають білок значно швидше, ніж будь-яка окремо."},
+{n:12,nm:"Пептидази",sh:"Пептидази",al:"амінопептидази, карбоксипептидази, дипептидази",cl:"Гідролази (екзопептидази)",ec:"КФ 3.4.11–3.4.17",th:"dig",
+wh:"Фінальна бригада: відщеплюють амінокислоти по одній.",
+fa:"Карбоксипептидаза A має в активному центрі іон цинку — без нього вона не працює.",
+o:"Підшлункова залоза (карбоксипептидази) і тонкий кишківник",t:"Ацинуси підшлункової залози; епітелій ворсинок",c:"Просвіт кишки, щіточкова облямівка й цитоплазма ентероцитів",
+b:["pancreas","gut"],k:["lumen","brush","cyto"],s:["Пептид","H₂O"],p:["Амінокислота","Коротший пептид"],
+cd:"Відщеплюють кінцеві амінокислоти з N-кінця (амінопептидази) або C-кінця (карбоксипептидази)",
+why:"Амінокислоти всмоктуються в кров і стають цеглинками для наших власних білків — ферментів, гормонів, мʼязів.",
+no:"Без завершального етапу пептиди не всмоктуються повністю, і організм втрачає незамінні амінокислоти.",
+ph:7.5,env:"тонкий кишківник, pH ≈ 7,5",dis:["Лактоза","Тригліцерид"],
+q:"Чим екзопептидази відрізняються від ендопептидаз (пепсину, трипсину)?",a:["Відщеплюють амінокислоти з кінців ланцюга, а не ріжуть посередині","Розщеплюють жири замість білків","Працюють лише в шлунку","Синтезують білки, а не розщеплюють"],
+x:"Ендо- означає «всередині», екзо- — «зовні». Як спершу розрізати ковбасу на шматки, а потім відкушувати з країв.",
+tq:"Чому білки з їжі не можуть потрапити в кров цілими?",ta:"Вони завеликі для транспортерів ентероцитів, а чужорідні білки в крові викликали б імунну реакцію. Тому їх розбирають до амінокислот і коротких пептидів."},
+{n:13,nm:"Гексокіназа",sh:"Гексо\u00adкіназа",al:"кіназа гексоз",cl:"Трансфераза (кіназа)",ec:"КФ 2.7.1.1",th:"en",
+wh:"Вхідні двері гліколізу: «замикає» глюкозу в клітині.",
+fa:"Гексокіназа — класичний приклад індукованої відповідності: звʼязавши глюкозу, дві її частини змикаються, як щелепи.",
+o:"Майже всі тканини: мозок, мʼязи, еритроцити (у печінці — глюкокіназа)",t:"Нервова, мʼязова тканини, кров",c:"Цитоплазма; частина звʼязана із зовнішньою мембраною мітохондрій",
+b:["all"],k:["cyto"],s:["Глюкоза","АТФ"],p:["Глюкозо-6-фосфат","АДФ"],
+cd:"Потребує Mg²⁺; гальмується власним продуктом — глюкозо-6-фосфатом",
+why:"Фосфорильована глюкоза не може вийти з клітини й готова до наступних реакцій гліколізу.",
+no:"Мозок майже повністю залежить від глюкози, тож гексокіназа там працює без перерви.",
+ph:7.4,env:"цитоплазма, pH ≈ 7,2",dis:["Лактоза","Піруват"],
+q:"Навіщо клітина одразу приєднує фосфат до глюкози?",a:["Заряджений глюкозо-6-фосфат не може вийти з клітини через транспортери","Щоб глюкоза швидше вийшла в кров","Фосфат робить глюкозу солодшою","Щоб перетворити глюкозу на білок"],
+x:"Транспортери GLUT впізнають лише вільну глюкозу. Фосфатна група — як бирка «тільки для внутрішнього користування».",
+tq:"Чому в печінці працює глюкокіназа з низькою спорідненістю до глюкози?",ta:"Вона активна лише при високій глюкозі (після їжі): печінка забирає надлишок і запасає його, а при низькій глюкозі лишає її мозку та іншим органам."},
+{n:14,nm:"Фосфофруктокіназа-1",sh:"ФФК-1",al:"ФФК-1",cl:"Трансфераза (кіназа)",ec:"КФ 2.7.1.11",th:"en",
+wh:"Головний регулятор, диригент гліколізу.",
+fa:"ФФК-1 — алостеричний фермент: окрім активного центру, вона має регуляторні ділянки, що відчувають рівень АТФ, АМФ і цитрату.",
+o:"Усі клітини, особливо скелетні мʼязи, печінка, мозок",t:"Мʼязова, печінкова, нервова тканини",c:"Цитоплазма",
+b:["muscle","liver","brain"],k:["cyto"],s:["Фруктозо-6-фосфат","АТФ"],p:["Ф-1,6-бісфосфат|Фруктозо-1,6-бісфосфат","АДФ"],
+cd:"Вмикають АМФ, АДФ, фруктозо-2,6-бісфосфат; гальмують АТФ, цитрат, H⁺",
+why:"Це перший крок, характерний лише для гліколізу. Тут клітина вирішує, скільки глюкози спалити, залежно від потреби в енергії.",
+no:"Нестача мʼязової ФФК (хвороба Таруї) спричиняє біль і судоми під час навантаження.",
+ph:7.4,env:"цитоплазма, pH ≈ 7,2",dis:["Глюкоза","Лактат"],
+q:"Під час бігу в мʼязах падає рівень АТФ і зростає АМФ. Що відбувається з ФФК-1?",a:["Активується — гліколіз прискорюється","Гальмується — гліколіз сповільнюється","Руйнується","Не змінюється: на неї діють лише гормони"],
+x:"АМФ — сигнал «енергії мало». Він знімає гальмування АТФ, і фермент працює швидше.",
+tq:"Чому закислення мʼяза гальмує ФФК-1 і чому це корисно?",ta:"Це запобіжник: якби гліколіз працював без зупину, кислотність зростала б далі й пошкодила клітину. Гальмування ФФК-1 сповільнює утворення кислоти."},
+{n:15,nm:"Піруваткіназа",sh:"Піруват\u00adкіназа",al:"ПК",cl:"Трансфераза (кіназа)",ec:"КФ 2.7.1.40",th:"en",
+wh:"Фінальний крок гліколізу: робить АТФ напряму.",
+fa:"Піруваткіназу вмикає фруктозо-1,6-бісфосфат — продукт ФФК-1 (день 14). Клітина заздалегідь готує кінець конвеєра до приходу сировини.",
+o:"Усі клітини; особливо печінка, мʼязи, еритроцити",t:"Мʼязова, печінкова тканини, кров",c:"Цитоплазма",
+b:["liver","muscle","blood"],k:["cyto"],s:["Фосфоенолпіруват","АДФ"],p:["Піруват","АТФ"],
+cd:"Субстратне фосфорилювання; потребує Mg²⁺ і K⁺",
+why:"Дає АТФ без кисню й мітохондрій. Піруват далі йде в мітохондрії або перетворюється на лактат.",
+no:"Спадковий дефіцит піруваткінази еритроцитів спричиняє гемолітичну анемію.",
+ph:7.4,env:"цитоплазма, pH ≈ 7,2",dis:["Глюкоза","Цитрат"],
+q:"Чому нестача піруваткінази найсильніше вражає саме еритроцити?",a:["Еритроцити не мають мітохондрій і отримують АТФ лише з гліколізу","В еритроцитах немає глюкози","Еритроцити — найбільші клітини тіла","Піруваткіназа є тільки в еритроцитах"],
+x:"Без АТФ еритроцит не підтримує форму та іонний баланс мембрани й руйнується (гемоліз).",
+tq:"Чим субстратне фосфорилювання відрізняється від роботи АТФ-синтази?",ta:"Тут фосфат переходить на АДФ безпосередньо з багатого енергією субстрату. АТФ-синтаза (день 21) натомість використовує енергію градієнта протонів."},
+{n:16,nm:"Лактатдегідрогеназа",sh:"ЛДГ",al:"ЛДГ",cl:"Оксидоредуктаза",ec:"КФ 1.1.1.27",th:"en",
+wh:"Рятівник гліколізу, коли бракує кисню.",
+fa:"ЛДГ має пʼять ізоферментів. Їхні рівні в крові допомагають лікарям шукати пошкодження серця, печінки чи мʼязів.",
+o:"Скелетні мʼязи, серце, печінка, еритроцити",t:"Мʼязова тканина, кров",c:"Цитоплазма",
+b:["muscle","heart","liver","blood"],k:["cyto"],s:["Піруват","НАДН"],p:["Лактат","НАД⁺"],
+cd:"Реакція оборотна: у печінці й серці лактат знову перетворюється на піруват",
+why:"Відновлює НАД⁺, без якого гліколіз зупиниться. Тому мʼязи можуть працювати навіть при нестачі кисню.",
+no:"Біль у мʼязах на другий день після тренування спричиняє не лактат (його прибирають за години), а мікропошкодження волокон.",
+ph:7.4,env:"цитоплазма, pH ≈ 7,2",dis:["Цитрат","Мальтоза"],
+q:"Навіщо мʼязу під час спринту перетворювати піруват на лактат?",a:["Щоб відновити НАД⁺ і гліколіз продовжувався без кисню","Бо лактат дає більше АТФ, ніж глюкоза","Щоб запасти білок","Щоб навмисно закислити мʼяз"],
+x:"Гліколізу потрібен НАД⁺. Без кисню мітохондрії не можуть його відновити, і цю роботу бере на себе ЛДГ.",
+tq:"Куди дівається лактат з мʼязів після тренування?",ta:"З кровʼю він потрапляє в печінку, перетворюється на піруват і далі на глюкозу (цикл Корі), а серце спалює лактат як паливо."},
+{n:17,nm:"Глікогенсинтаза",sh:"Глікоген\u00adсинтаза",al:"УДФ-глюкоза-глікогенглюкозилтрансфераза",cl:"Трансфераза",ec:"КФ 2.4.1.11",th:"met",
+wh:"Комірник: складає глюкозу в запас — глікоген.",
+fa:"Глікогенсинтаза не може почати з нуля: їй потрібен праймер — білок глікогенін, який сам приєднує до себе перші залишки глюкози.",
+o:"Печінка і скелетні мʼязи",t:"Гепатоцити, мʼязові волокна",c:"Цитоплазма, на гранулах глікогену",
+b:["liver","muscle"],k:["cyto","glyc"],s:["УДФ-глюкоза","Глікоген (n)"],p:["Глікоген (n+1)","УДФ"],
+cd:"Утворює α-1,4-звʼязки; розгалуження (α-1,6) додає окремий фермент; вмикається інсуліном",
+why:"Після їжі зберігає глюкозу на потім і не підвищує осмотичний тиск клітини: одна велика молекула глікогену замість тисяч молекул глюкози.",
+no:"Спадкова нестача печінкової глікогенсинтази спричиняє гіпоглікемію натще.",
+ph:7.4,env:"цитоплазма, pH ≈ 7,2",dis:["Лактоза","Крохмаль"],
+q:"Який гормон вмикає глікогенсинтазу після смачного обіду?",a:["Інсулін","Глюкагон","Адреналін","Кортизол"],
+x:"Інсулін запускає дефосфорилювання глікогенсинтази, і вона активується. Глюкагон і адреналін діють навпаки.",
+tq:"Чому глікоген такий розгалужений?",ta:"Кожна гілка має кінець, до якого можна додати або від якого можна відщепити глюкозу. Більше кінців — швидше запасання й мобілізація."},
+{n:18,nm:"Глікогенфосфорилаза",sh:"Глікоген\u00adфосфорилаза",al:"фосфорилаза глікогену",cl:"Трансфераза",ec:"КФ 2.4.1.1",th:"met",
+wh:"Відкриває комору: відщеплює глюкозу від глікогену.",
+fa:"Кофермент глікогенфосфорилази — піридоксальфосфат, форма вітаміну B₆. Більша частина B₆ в організмі зосереджена в мʼязах саме на цьому ферменті.",
+o:"Печінка і скелетні мʼязи",t:"Гепатоцити, мʼязові волокна",c:"Цитоплазма, на гранулах глікогену",
+b:["liver","muscle"],k:["cyto","glyc"],s:["Глікоген (n)","Фн|Фосфат"],p:["Глюкозо-1-фосфат","Глікоген (n−1)"],
+cd:"Фосфороліз α-1,4-звʼязків; вмикається глюкагоном і адреналіном, у мʼязах — також АМФ і Ca²⁺",
+why:"Печінка так підтримує рівень глюкози в крові між прийомами їжі, а мʼязи отримують швидке паливо для скорочення.",
+no:"Хвороба Мак-Ардла (немає мʼязової фосфорилази): швидка втома й судоми під час навантаження.",
+ph:6.8,env:"цитоплазма, pH ≈ 7",dis:["Целюлоза","Тригліцерид"],
+q:"Чому глікоген мʼязів не може підвищити рівень глюкози в крові, а глікоген печінки — може?",a:["У мʼязах немає глюкозо-6-фосфатази, тож глюкоза лишається в мʼязі","Мʼязовий глікоген складається з фруктози","Мʼязи не мають кровоносних судин","Фосфорилаза в мʼязах не працює"],
+x:"Фосфорильована глюкоза не виходить із клітини (згадай день 13). Лише печінка може відщепити фосфат і випустити глюкозу в кров.",
+tq:"Чому фосфороліз вигідніший за гідроліз для розщеплення глікогену?",ta:"Продукт уже фосфорильований, тож не треба витрачати АТФ на гексокіназу. Гліколіз із глікогену дає на 1 АТФ більше, ніж з вільної глюкози."},
+{n:19,nm:"Альдолаза",sh:"Альдолаза",al:"фруктозо-1,6-бісфосфат-альдолаза",cl:"Ліаза",ec:"КФ 4.1.2.13",th:"en",
+wh:"Розрізає шестивуглецевий цукор навпіл.",
+fa:"Альдолаза A працює в мʼязах, B — у печінці, C — у мозку. Альдолаза B потрібна ще й для засвоєння фруктози.",
+o:"Усі клітини; мʼязи, печінка, мозок",t:"Мʼязова, печінкова, нервова тканини",c:"Цитоплазма",
+b:["muscle","liver","brain"],k:["cyto"],s:["Ф-1,6-бісфосфат|Фруктозо-1,6-бісфосфат"],p:["ДГАФ|Дигідроксіацетонфосфат","Г-3-Ф|Гліцеральдегід-3-фосфат"],
+cd:"Альдольне розщеплення; реакція оборотна і працює також у глюконеогенезі",
+why:"Без неї гліколіз не дійде до стадії, на якій утворюються АТФ і НАДН.",
+no:"Дефіцит альдолази B — спадкова непереносимість фруктози: після фруктів і солодощів падає глюкоза в крові, страждає печінка.",
+ph:7.4,env:"цитоплазма, pH ≈ 7,2",dis:["Глюкоза","Сахароза"],
+q:"Альдолаза розщеплює молекулу з 6 атомами вуглецю. Скільки атомів вуглецю в кожному продукті?",a:["3 і 3","2 і 4","1 і 5","6 і 6"],
+x:"Обидва продукти — тріози: ДГАФ і гліцеральдегід-3-фосфат. ДГАФ ще й перетворюється на Г-3-Ф, тож з однієї глюкози виходить дві однакові половинки.",
+tq:"Чому людям зі спадковою непереносимістю фруктози не можна навіть звичайного цукру?",ta:"Сахараза (день 3) розщеплює сахарозу на глюкозу й фруктозу, і фруктоза все одно потрапляє в печінку."},
+{n:20,nm:"Цитратсинтаза",sh:"Цитрат\u00adсинтаза",al:"перший фермент циклу Кребса",cl:"Трансфераза",ec:"КФ 2.3.3.1",th:"en",
+wh:"Запалює вічний двигун клітини — цикл Кребса.",
+fa:"Активність цитратсинтази в мʼязі — популярний показник кількості мітохондрій. Після тренувань на витривалість вона зростає.",
+o:"Усі клітини з мітохондріями: серце, мʼязи, печінка, мозок",t:"Особливо багато в серцевому мʼязі",c:"Матрикс мітохондрій",
+b:["all"],k:["mito"],s:["Оксалоацетат","Ацетил-КоА","H₂O"],p:["Цитрат","КоА"],
+cd:"Перша реакція циклу трикарбонових кислот; гальмується АТФ, НАДН, сукциніл-КоА",
+why:"Ацетильні групи з вуглеводів, жирів і амінокислот входять у цикл саме тут, щоб згоріти до CO₂ і дати НАДН та ФАДН₂ для синтезу АТФ.",
+no:"Цитрат, що виходить з мітохондрій, — сигнал достатку: гальмує ФФК-1 (день 14) і вмикає АКК (день 7).",
+ph:8,env:"матрикс мітохондрій, pH ≈ 7,8",dis:["Глюкоза","Лактат"],
+q:"Яку речовину цитратсинтаза приєднує до ацетил-КоА?",a:["Оксалоацетат","Глюкозу","Лактат","Гліцерол"],
+x:"C₂ (ацетил) + C₄ (оксалоацетат) = C₆ (цитрат). Наприкінці циклу оксалоацетат відновлюється — тому це цикл.",
+tq:"Чому цикл Кребса зупиняється без кисню, хоча кисень у ньому прямо не бере участі?",ta:"Циклу потрібні НАД⁺ і ФАД. Їх відновлює дихальний ланцюг, передаючи електрони на кисень. Немає O₂ — немає НАД⁺ — цикл стоїть."},
+{n:21,nm:"АТФ-синтаза",sh:"АТФ-синтаза",al:"F₀F₁-АТФаза",cl:"Транслоказа",ec:"КФ 7.1.2.2",th:"en",
+wh:"Найменший роторний двигун у світі.",
+fa:"За добу людина синтезує приблизно стільки АТФ, скільки важить сама, і майже весь цей АТФ робить АТФ-синтаза, раз у раз перезаряджаючи ті самі молекули.",
+o:"Усі клітини з мітохондріями; найбільше — серце, мʼязи, мозок",t:"Серцевий і скелетні мʼязи",c:"Внутрішня мембрана мітохондрій (кристи)",
+b:["all"],k:["imm"],s:["АДФ","Фн|Фосфат","H⁺"],p:["АТФ","H₂O"],
+cd:"Енергію дає потік протонів через частину F₀; приблизно 3 АТФ за один оберт ротора",
+why:"Дає основну частину АТФ — універсальної енергетичної валюти клітини для скорочення мʼязів, синтезу речовин і нервових імпульсів.",
+no:"Речовини, що блокують АТФ-синтазу (наприклад, олігоміцин), зупиняють клітинне дихання.",
+ph:7.8,env:"матрикс мітохондрій, pH ≈ 7,8",dis:["Глюкоза","Лактоза"],
+q:"Що змушує обертатися ротор АТФ-синтази?",a:["Потік протонів H⁺ через внутрішню мембрану мітохондрій","Електричні імпульси нервів","Обертання молекули ДНК","Удари молекул глюкози об мембрану"],
+x:"Дихальний ланцюг перекачує протони в міжмембранний простір, а назад вони повертаються лише через АТФ-синтазу — як вода через турбіну.",
+tq:"Чому АТФ-синтазу називають молекулярною машиною?",ta:"Вона перетворює енергію потоку протонів на механічне обертання, а обертання — на хімічну енергію звʼязку в АТФ. За розкриття цього механізму дали Нобелівську премію 1997 року."},
+{n:22,nm:"Каталаза",sh:"Каталаза",al:"гемовий фермент",cl:"Оксидоредуктаза",ec:"КФ 1.11.1.6",th:"def",
+wh:"Рекордсменка швидкості: знешкоджує пероксид водню.",
+fa:"Одна молекула каталази розкладає мільйони молекул H₂O₂ щосекунди. Це один із найшвидших ферментів.",
+o:"Печінка, нирки, еритроцити (є майже в усіх клітинах)",t:"Печінкова тканина, кров",c:"Пероксисоми (в еритроцитах — цитоплазма)",
+b:["liver","blood"],k:["perox"],s:["H₂O₂","H₂O₂"],p:["H₂O","H₂O","O₂"],eq:"2 H₂O₂ → 2 H₂O + O₂",
+cd:"Містить гем із залізом",
+why:"Пероксид водню утворюється в клітинах постійно. Без каталази він пошкоджував би ДНК, білки й мембрани.",
+no:"Акаталаземія — рідкісна спадкова відсутність каталази; часто проявляється виразками ясен і ротової порожнини.",
+ph:7,env:"пероксисоми, pH ≈ 7",dis:["Лактоза","Піруват"],
+q:"Чому перекис водню піниться на шматочку сирої картоплі, але не на звареній?",a:["Каталаза сирої картоплі розкладає H₂O₂ з виділенням кисню, а при варінні фермент денатурує","У звареній картоплі більше крохмалю","Перекис реагує лише з холодними предметами","Варена картопля містить більше каталази"],
+x:"Пухирці — це кисень. Висока температура руйнує просторову будову білка-ферменту, і реакція зупиняється.",
+tq:"Навіщо тримати каталазу саме в пероксисомах?",ta:"У пероксисомах відбуваються реакції, що утворюють H₂O₂ (наприклад, окиснення довгих жирних кислот). Знешкоджувати його найвигідніше одразу на місці утворення."},
+{n:23,nm:"Супероксиддисмутаза",sh:"СОД",al:"СОД",cl:"Оксидоредуктаза",ec:"КФ 1.15.1.1",th:"def",
+wh:"Перша лінія антиоксидантного захисту.",
+fa:"Мутації гена SOD1 повʼязані з однією зі спадкових форм бічного аміотрофічного склерозу (БАС).",
+o:"Усі аеробні клітини; багато в печінці, мозку, еритроцитах",t:"Усі тканини",c:"Cu/Zn-СОД — цитоплазма; Mn-СОД — матрикс мітохондрій; СОД3 — позаклітинно",
+b:["all"],k:["cyto","mito","lumen"],s:["O₂•⁻|Супероксид O₂•⁻","O₂•⁻|Супероксид O₂•⁻","2 H⁺"],p:["H₂O₂","O₂"],eq:"2 O₂•⁻ + 2 H⁺ → H₂O₂ + O₂",
+cd:"Дисмутація: один супероксид окиснюється, інший відновлюється; потрібні мідь і цинк або марганець",
+why:"Супероксид-радикал неминуче утворюється в дихальному ланцюзі мітохондрій. СОД перетворює його на менш небезпечний H₂O₂, який далі прибирає каталаза (день 22).",
+no:"Миші без мітохондріальної Mn-СОД гинуть у перші тижні життя.",
+ph:7.4,env:"цитоплазма, pH ≈ 7,2",dis:["Глюкоза","Тригліцерид"],
+q:"СОД перетворює супероксид на пероксид водню. Який фермент нашого календаря прибирає цей H₂O₂?",a:["Каталаза","Амілаза","Лактатдегідрогеназа","Трипсин"],
+x:"СОД і каталаза працюють у парі: O₂•⁻ → H₂O₂ → H₂O + O₂.",
+tq:"Чому мікроелементи мідь, цинк і марганець важливі для антиоксидантного захисту?",ta:"Вони входять до активних центрів різних форм СОД. Мідь і марганець змінюють валентність, приймаючи й віддаючи електрон."},
+{n:24,nm:"ДНК-полімераза",sh:"ДНК-полі\u00adмераза",al:"нуклеотидилтрансфераза",cl:"Трансфераза",ec:"КФ 2.7.7.7",th:"gen",
+wh:"Копіювальниця генетичної інформації.",
+fa:"Завдяки самоперевірці (3′→5′ екзонуклеазна активність) і системам репарації копіювання помиляється приблизно один раз на мільярд нуклеотидів.",
+o:"Усі клітини, що діляться: кістковий мозок, епітелій кишки, шкіра, зони росту",t:"Тканини, що оновлюються",c:"Ядро (реплікація хромосом); ДНК-полімераза γ — у мітохондріях",
+b:["all"],k:["nuc","mito"],s:["дНТФ|Дезоксинуклеозидтрифосфат","ДНК-матриця"],p:["ДНК (n+1)","PPᵢ|Пірофосфат"],
+eq:"ДНК (n) + дНТФ → ДНК (n+1) + PPᵢ (за матрицею)",
+cd:"Нарощує ланцюг лише в напрямку 5′→3′ і тільки від праймера; потребує Mg²⁺",
+why:"Кожен поділ клітини потребує точної копії всього геному — мільярдів пар нуклеотидів. Без полімерази не було б ні росту, ні загоєння ран.",
+no:"Багато противірусних ліків (наприклад, ацикловір) блокують саме вірусні ДНК-полімерази.",
+ph:7.5,env:"ядро, pH ≈ 7,4",dis:["Амінокислоти","Глюкоза"],
+q:"Чому для ПЛР-тестів використовують ДНК-полімеразу бактерії з гарячих джерел?",a:["Вона витримує нагрівання до ~95 °C, потрібне для розплітання ДНК","Вона працює лише в шлунку","Вона синтезує білки замість ДНК","Її найпростіше отримати з картоплі"],
+x:"Taq-полімераза з бактерії Thermus aquaticus працює найкраще близько 72 °C. Людська полімераза при такій температурі денатурувала б у першому ж циклі.",
+tq:"Чому ДНК-полімераза не може почати новий ланцюг з нуля?",ta:"Їй потрібен готовий 3′-OH кінець, до якого приєднується наступний нуклеотид. Його дає короткий праймер (у клітині — РНК-праймер, який синтезує праймаза)."}
+];
+const TH={dig:{n:"Травлення",c:"#c9302c",t:"#fff"},met:{n:"Метаболізм",c:"#2b9348",t:"#fff"},en:{n:"Енергетика",c:"#f0a81c",t:"#14244a"},gen:{n:"Генетична інформація",c:"#6c44bb",t:"#fff"},def:{n:"Захист клітини",c:"#12909a",t:"#fff"}};
+const ORDER=[1,17,6,22,11,3,14,9,20,5,24,12,8,19,2,13,16,23,7,21,10,4,18,15];
+const BIG=[1,24],WIDE=[4,9,13,17,21,22];
+const CH=[
+{id:"gly",nm:"Гліколіз",seq:[13,14,19,15,16],tx:"Глюкоза → глюкозо-6-фосфат → … → фруктозо-1,6-бісфосфат → дві тріози → … → піруват → лактат (без кисню)."},
+{id:"bread",nm:"Від хліба до АТФ",seq:[1,2,13,14,15,20,21],tx:"Крохмаль → мальтоза → глюкоза → гліколіз → піруват → цикл Кребса → АТФ на роторі АТФ-синтази."},
+{id:"prot",nm:"Перетравлення білка",seq:[9,10,12],tx:"Білок → поліпептиди (шлунок) → короткі пептиди (кишка) → амінокислоти."},
+{id:"fat",nm:"Від цукру до жиру",seq:[13,14,15,20,7,8],tx:"Глюкоза → піруват → цитрат у мітохондрії → ацетил-КоА в цитоплазмі → малоніл-КоА → пальмітат."},
+{id:"ox",nm:"Знешкодження радикалів",seq:[23,22],tx:"Супероксид O₂•⁻ → пероксид водню H₂O₂ → вода й кисень."}
+];
+
+/* ---------- утиліти ---------- */
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const lab=s=>s.split("|")[0],full=s=>s.split("|").pop();
+const fmt=s=>esc(s).replace(/день (\d+)/g,(m,d)=>`<button type="button" class="dl" data-go="${d}">день ${d}</button>`);
+const eqText=e=>e.eq||e.s.map(full).join(" + ")+" → "+e.p.map(full).join(" + ");
+const dec=v=>String(v).replace(".",",");
+const sleep=ms=>new Promise(r=>setTimeout(r,RM?0:ms));
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function shuffle(a,R=Math.random){for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const I={
+flask:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5.6 9.6A1.6 1.6 0 0 0 5.8 21h12.4a1.6 1.6 0 0 0 1.4-2.4L14 9V3"/><path d="M7.5 15h9"/></svg>',
+pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>',
+gear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="7.2" stroke-dasharray="3.2 2.4"/></svg>',
+bulb:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg>',
+therm:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14.5V5a2 2 0 0 1 4 0v9.5a4 4 0 1 1-4 0z"/><path d="M12 9v7"/></svg>',
+quest:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.7"/><path d="M12 17h.01"/></svg>',
+lock:'<svg class="lk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>'
+};
+const TABS=[["Фермент дня",I.flask],["Де працює?",I.pin],["Що робить?",I.gear],["Чому це важливо?",I.bulb],["Лабораторія",I.therm],["Біозагадка",I.quest]];
+
+/* ---------- жаба ---------- */
+function frog(vb){return `<svg viewBox="${vb}" role="img" aria-label="Жаба-науковець у новорічній шапці"><defs><radialGradient id="fgr" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#b8f27c"/><stop offset=".6" stop-color="#5cc23d"/><stop offset="1" stop-color="#2a8a2e"/></radialGradient><radialGradient id="fgl" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".55" stop-color="#d8f1ff" stop-opacity=".12"/><stop offset="1" stop-color="#8fd0ff" stop-opacity=".35"/></radialGradient><linearGradient id="fht" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5d4c"/><stop offset="1" stop-color="#b4231a"/></linearGradient></defs>
+<ellipse cx="120" cy="245" rx="86" ry="6" fill="rgba(0,0,0,.3)"/>
+<path d="M32 246Q36 176 120 168Q204 176 208 246Z" fill="#f4f6fb"/><path d="M120 168Q204 176 208 246H120Z" fill="#dde3ef"/>
+<path d="M97 174Q120 206 143 174Q131 169 120 169Q109 169 97 174Z" fill="#3f9d3a"/>
+<path d="M97 174 113 216 103 220 86 182ZM143 174 127 216 137 220 154 182Z" fill="#fff" stroke="#cfd6e4" stroke-width="2"/>
+<g fill="#3f9d3a"><circle cx="168" cy="216" r="6"/><circle cx="160" cy="206" r="3"/><circle cx="168" cy="203" r="3"/><circle cx="176" cy="206" r="3"/></g>
+<ellipse cx="120" cy="136" rx="88" ry="54" fill="url(#fgr)"/>
+<circle cx="78" cy="94" r="38" fill="url(#fgr)"/><circle cx="162" cy="94" r="38" fill="url(#fgr)"/>
+<path d="M52 64Q70 6 150 10Q190 14 204 50Q184 30 160 44Z" fill="url(#fht)"/>
+<path d="M46 66Q100 38 166 46" stroke="#fff" stroke-width="18" stroke-linecap="round" fill="none"/><circle cx="206" cy="54" r="13" fill="#fff"/>
+<path d="M40 96Q120 76 200 96" stroke="#5e9ec4" stroke-width="7" fill="none"/>
+<circle cx="78" cy="94" r="26" fill="#fff"/><circle cx="162" cy="94" r="26" fill="#fff"/>
+<circle cx="82" cy="98" r="15" fill="#f2b705"/><circle cx="158" cy="98" r="15" fill="#f2b705"/>
+<circle cx="83" cy="99" r="8.5" fill="#141414"/><circle cx="157" cy="99" r="8.5" fill="#141414"/>
+<circle cx="78" cy="92" r="4" fill="#fff"/><circle cx="152" cy="92" r="4" fill="#fff"/>
+<circle cx="78" cy="94" r="31" fill="url(#fgl)" stroke="#bfe6ff" stroke-width="6"/><circle cx="162" cy="94" r="31" fill="url(#fgl)" stroke="#bfe6ff" stroke-width="6"/>
+<circle cx="112" cy="124" r="2.6" fill="#1d5e1d"/><circle cx="128" cy="124" r="2.6" fill="#1d5e1d"/>
+<ellipse cx="58" cy="142" rx="11" ry="6" fill="#ff9fb0" opacity=".7"/><ellipse cx="182" cy="142" rx="11" ry="6" fill="#ff9fb0" opacity=".7"/>
+<path d="M68 140Q120 196 172 140Q120 156 68 140Z" fill="#7a1f2b"/><path d="M97 163Q120 184 143 163Q120 169 97 163Z" fill="#ff7b8a"/>
+<path d="M66 140Q120 157 174 140" stroke="#1d5e1d" stroke-width="3" fill="none" stroke-linecap="round"/></svg>`}
+
+/* ---------- білкова «кулька» ---------- */
+function blob(n,o){
+  const R=rng(n*7919+o.count),h0=(n*47+205)%360,H=[h0,(h0+55)%360,(h0+190)%360],id=o.id;
+  let defs="",c="";
+  H.forEach((h,k)=>{defs+=`<radialGradient id="${id}g${k}" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="hsl(${h} 95% 90%)"/><stop offset=".35" stop-color="hsl(${h} 80% 60%)"/><stop offset="1" stop-color="hsl(${h} 75% 27%)"/></radialGradient>`});
+  const P=[],a0=R()*6.283;
+  for(let i=0;i<o.count;i++){let x,y,z;do{x=R()*2-1;y=R()*2-1;z=R()*2-1}while(x*x+y*y+z*z>1);
+    const ang=((Math.atan2(y,x)-a0+(R()-.5)*.8)%6.283+6.283)%6.283;P.push({x,y,z,d:Math.floor(ang/2.0944)%3})}
+  P.sort((a,b)=>a.z-b.z);
+  const rr=o.count>50?13:o.count>30?16:20;
+  for(const p of P){const r=rr*(.78+.3*(p.z+1)/2);c+=`<circle cx="${(100+p.x*62).toFixed(1)}" cy="${(94+p.y*58).toFixed(1)}" r="${r.toFixed(1)}" fill="url(#${id}g${p.d})" style="--dx:${(p.x*34).toFixed(0)};--dy:${(p.y*30).toFixed(0)}"/>`}
+  return `<svg viewBox="0 0 200 200" aria-hidden="true"><defs>${defs}</defs><ellipse cx="100" cy="180" rx="62" ry="8" fill="rgba(20,36,74,.18)"/><g${o.bob?' class="bob"':""}>${c}</g></svg>`;
+}
+
+/* ---------- стан ---------- */
+const KEY="bioadvent-2026";
+const S={open:[],solved:{},tries:{},stars:[],react:[],chains:[],bd:[],kr:{},teacher:false,sort:"cal",sound:true,name:"",best:0};
+let F="all",cur=0,tab=0,busy=0,G=0,lastDoor=null,RO=[];
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(_){}}
+const now=new Date();
+function dayOK(n){const y=now.getFullYear();if(y>2026)return true;if(y<2026||now.getMonth()<11)return false;return now.getDate()>=n}
+const unl=n=>S.teacher||dayOK(n);
+const todayN=(now.getFullYear()===2026&&now.getMonth()===11&&now.getDate()<=24)?now.getDate():0;
+const solvedN=()=>Object.keys(S.solved).length;
+const pts=()=>S.open.length+S.react.length+S.stars.length+Object.values(S.solved).reduce((a,v)=>a+(v===2?3:1),0);
+
+/* ---------- звук ---------- */
+let ac=null;
+function tone(k){if(!S.sound)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume();
+  const q={chime:[[1046,0],[1568,.09]],ok:[[523,0],[659,.08],[784,.16],[1046,.24]],bad:[[220,0],[175,.12]],pop:[[880,0]]}[k];
+  for(const[f,t]of q){const o=ac.createOscillator(),g=ac.createGain(),st=ac.currentTime+t;o.type=k==="bad"?"triangle":"sine";o.frequency.value=f;g.gain.setValueAtTime(.0001,st);g.gain.exponentialRampToValueAtTime(k==="bad"?.09:.12,st+.015);g.gain.exponentialRampToValueAtTime(.0001,st+.35);o.connect(g).connect(ac.destination);o.start(st);o.stop(st+.4)}}catch(_){}}
+
+/* ---------- конфеті й сніг ---------- */
+const fx=$("#fx"),fc=fx.getContext("2d");let parts=[],fxOn=false;
+function sizeFx(){const d=Math.min(2,devicePixelRatio||1);fx.width=innerWidth*d;fx.height=innerHeight*d;fc.setTransform(d,0,0,d,0,0)}
+function burst(x,y,n=70){if(RM)return;const C=["#ffd23f","#d63a2c","#55c23d","#ffffff","#7fc8ff"];
+  for(let i=0;i<n;i++)parts.push({x,y,vx:(Math.random()-.5)*11,vy:-Math.random()*10-3,r:3+Math.random()*4,c:C[i%5],a:Math.random()*6,va:(Math.random()-.5)*.4});
+  if(!fxOn){fxOn=true;requestAnimationFrame(fxLoop)}}
+function fxLoop(){fc.clearRect(0,0,innerWidth,innerHeight);for(const p of parts){p.vy+=.35;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.a+=p.va;fc.save();fc.translate(p.x,p.y);fc.rotate(p.a);fc.fillStyle=p.c;fc.fillRect(-p.r,-p.r/2,p.r*2,p.r);fc.restore()}
+  parts=parts.filter(p=>p.y<innerHeight+30);if(parts.length)requestAnimationFrame(fxLoop);else{fxOn=false;fc.clearRect(0,0,innerWidth,innerHeight)}}
+const burstAt=el=>{if(!el)return;const r=el.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2)};
+function snow(){const c=$("#snow"),x=c.getContext("2d");let w,h,fl=[];
+  const rs=()=>{const d=Math.min(2,devicePixelRatio||1);w=innerWidth;h=innerHeight;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0);fl=Array.from({length:Math.round(Math.min(110,w/10))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2.2+.6,v:Math.random()*.6+.25,p:Math.random()*6.28}));draw()};
+  const draw=()=>{x.clearRect(0,0,w,h);x.fillStyle="#fff";for(const f of fl){x.globalAlpha=.3+f.r/4;x.beginPath();x.arc(f.x,f.y,f.r,0,6.283);x.fill()}};
+  rs();addEventListener("resize",()=>{rs();sizeFx()});if(RM)return;
+  const loop=()=>{if(!document.hidden){for(const f of fl){f.y+=f.v;f.p+=.01;f.x+=Math.sin(f.p)*.3;if(f.y>h+4){f.y=-4;f.x=Math.random()*w}}draw()}requestAnimationFrame(loop)};loop()}
+
+/* ---------- тост ---------- */
+function toast(m){const t=$("#toast");t.querySelector("p").textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("on"),4200)}
+const PRAISE=["Квакуюче правильно!","Чудово! Ти мислиш точно й специфічно, як фермент.","Так тримати, юний біохіміку!","Блискуче! Твій мозок працює на оптимумі."];
+
+/* ---------- шапка й статистика ---------- */
+function stats(){const set=(id,v,max)=>{$("#s-"+id).textContent=v;$("#b-"+id).style.width=Math.min(100,v/max*100)+"%"};
+  set("open",S.open.length,24);set("q",solvedN(),24);set("star",S.stars.length,24);set("pts",pts(),144)}
+function hint(){const y=now.getFullYear(),m=now.getMonth(),d=now.getDate();let t;
+  if(S.teacher)t="Режим вчителя: відкрито всі 24 дні.";
+  else if(y>2026||(y===2026&&m===11&&d>=24))t="Усі 24 дні вже настали: досліджуй будь-які дверцята!";
+  else if(y===2026&&m===11)t=d===1?"Сьогодні 1 грудня: відкрий перші дверцята!":`Сьогодні ${d} грудня: доступні дні 1–${d}. Наступні дверцята відкриються завтра.`;
+  else t="Календар почне відкриватися 1 грудня 2026. Щоб переглянути все наперед, увімкни режим вчителя.";
+  $("#hint").textContent=t}
+function chips(){$("#chips").innerHTML=[["all","Усі",""],...Object.entries(TH).map(([k,v])=>[k,v.n,v.c])].map(([k,n,c])=>{const cnt=k==="all"?24:D.filter(e=>e.th===k).length;
+  return `<button type="button" class="pill" data-f="${k}" aria-pressed="${F===k}" ${c?`style="--c:${c}"`:""}>${c?"<i></i>":""}${n} <small>${cnt}</small></button>`}).join("")}
+function tools(){$("#sortbtn").textContent=S.sort==="num"?"Порядок: за номером":"Порядок: як у календарі";
+  $("#teach").setAttribute("aria-pressed",S.teacher);$("#snd").setAttribute("aria-pressed",S.sound);$("#snd").textContent=S.sound?"Звук увімкнено":"Звук вимкнено"}
+
+/* ---------- календар ---------- */
+function inner(e){const dots=[S.react.includes(e.n),S.stars.includes(e.n),!!S.solved[e.n]].map((v,i)=>`<i class="${v?"on":""}" title="${["Реакцію запущено","Оптимум знайдено","Загадку розгадано"][i]}"></i>`).join("");
+  return `${blob(e.n,{count:22,id:"d"+e.n})}<b>${esc(e.sh)}</b><span class="dots">${dots}</span>`}
+function grid(){const ord=S.sort==="num"?D.map(e=>e.n):ORDER;
+  $("#cal").innerHTML=ord.map(n=>{const e=D[n-1],op=S.open.includes(n),lk=!unl(n),th=TH[e.th];
+    const cls=["door",BIG.includes(n)?"big":WIDE.includes(n)?"wide":"",op?"open":"",lk?"lock":"",F!=="all"&&e.th!==F?"dim":"",n===todayN&&!op?"today":""].join(" ");
+    const al=lk?`День ${n}: відкриється ${n} грудня`:op?`День ${n}: ${e.nm}`:`День ${n}: відкрити дверцята`;
+    return `<button type="button" class="${cls}" data-n="${n}" style="--c:${th.c};--t:${th.t}" aria-label="${esc(al)}"><span class="in">${op?inner(e):""}</span><span class="leaf"><span class="num">${n}</span>${lk?I.lock:""}</span></button>`}).join("")}
+function openDoor(btn,n){
+  if(!unl(n)){btn.classList.remove("shake");void btn.offsetWidth;btn.classList.add("shake");tone("bad");toast(`Ще рано! Ці дверцята відкриються ${n} грудня. Режим вчителя відкриває все одразу.`);return}
+  lastDoor=n;
+  if(S.open.includes(n)){showCard(n,0);return}
+  S.open.push(n);save();btn.querySelector(".in").innerHTML=inner(D[n-1]);btn.classList.remove("today");
+  requestAnimationFrame(()=>btn.classList.add("open"));tone("chime");burstAt(btn);stats();badges();
+  setTimeout(()=>showCard(n,0),RM?0:800)}
+
+/* ---------- схема тіла ---------- */
+const ORG={
+brain:{nm:"Мозок",c:"#f2a7bd",d:'<ellipse cx="190" cy="31" rx="20" ry="13"/>',p:[204,28],l:[372,22,"end"]},
+mouth:{nm:"Слинні залози",c:"#e56b6b",d:'<ellipse cx="190" cy="56" rx="8" ry="3.5"/><circle cx="172" cy="58" r="4.5"/><circle cx="208" cy="58" r="4.5"/>',p:[170,58],l:[8,62,"start"]},
+heart:{nm:"Серце",c:"#d63a2c",d:'<path d="M203 118C190 108 191 97 197 98c3 .5 6 3 6 3s3-2.6 6-3c6-1 7 10-6 20z"/>',p:[209,104],l:[372,96,"end"]},
+liver:{nm:"Печінка",c:"#9c4a2f",d:'<path d="M146 128Q170 119 196 129Q188 151 160 151Q143 149 146 128Z"/>',p:[150,136],l:[8,132,"start"]},
+stomach:{nm:"Шлунок",c:"#e5806b",d:'<path d="M200 127Q224 122 228 140Q230 162 208 163Q194 163 197 150Q207 150 207 141Q205 133 200 127Z"/>',p:[226,140],l:[372,140,"end"]},
+pancreas:{nm:"Підшлункова",c:"#f0a84e",d:'<ellipse cx="196" cy="167" rx="23" ry="5.5" transform="rotate(-8 196 167)"/>',p:[218,164],l:[372,172,"end"]},
+gut:{nm:"Тонка кишка",c:"#e98585",d:'<path d="M168 177H212Q221 177 221 184Q221 191 212 191H168Q159 191 159 199Q159 206 168 206H214" fill="none" stroke-width="7" stroke-linecap="round"/>',p:[221,198],l:[372,206,"end"]},
+fat:{nm:"Жирова тканина",c:"#f2c230",d:'<ellipse cx="146" cy="198" rx="7" ry="15"/><ellipse cx="234" cy="198" rx="7" ry="15"/>',p:[142,204],l:[8,212,"start"]},
+muscle:{nm:"Мʼязи",c:"#c8524b",d:'<ellipse cx="168" cy="262" rx="9" ry="25"/><ellipse cx="212" cy="262" rx="9" ry="25"/><ellipse cx="124" cy="140" rx="7" ry="19"/><ellipse cx="256" cy="140" rx="7" ry="19"/>',p:[160,262],l:[8,262,"start"]},
+blood:{nm:"Кров (еритроцити)",c:"#d63a2c",d:'<path d="M204 112 196 214 170 302M196 214 212 302M200 120 128 182M206 120 262 182" fill="none" stroke-width="3" stroke-linecap="round"/>',p:[210,292],l:[372,304,"end"]}};
+function bodySVG(keys){const all=keys.includes("all");
+  const sil=`<g class="org${all?" hi":""}" style="opacity:${all?1:.9}" fill="#ead2a0" stroke="${all?"#f0a81c":"#b8975a"}" stroke-width="${all?5:2}"><circle cx="190" cy="42" r="28"/><rect x="180" y="66" width="20" height="18"/><path d="M148 82Q190 74 232 82Q252 88 250 110L242 200Q238 222 220 226H160Q142 222 138 200L130 110Q128 88 148 82Z"/></g><g fill="none" stroke="#ead2a0" stroke-linecap="round"><path d="M136 96Q118 140 114 196" stroke-width="20"/><path d="M244 96Q262 140 266 196" stroke-width="20"/><path d="M170 224 166 318M210 224 214 318" stroke-width="24"/></g>`;
+  let o="",L="";
+  for(const[k,g]of Object.entries(ORG)){const hi=keys.includes(k);o+=`<g class="org${hi?" hi":""}${k==="blood"?" bl":""}" fill="${g.c}" stroke="${g.c}">${g.d}</g>`;
+    if(hi){const[x,y,a]=g.l,w=g.nm.length*9.2,x0=a==="end"?x-w-4:x+w+4;L+=`<line x1="${x0}" y1="${y-5}" x2="${g.p[0]}" y2="${g.p[1]}" stroke="#14244a" stroke-width="1.5"/><circle cx="${g.p[0]}" cy="${g.p[1]}" r="3" fill="#14244a"/><text class="lbl" x="${x}" y="${y}" text-anchor="${a}">${g.nm}</text>`}}
+  if(all)L+=`<text class="lbl" x="8" y="24">Майже всі клітини тіла</text>`;
+  return `<svg viewBox="0 0 380 330" role="img" aria-label="Схема тіла людини з виділеними органами">${sil}${o}${L}</svg>`}
+
+/* ---------- схема клітини ---------- */
+const PART={
+lumen:{nm:"Просвіт (поза клітиною)",d:'<rect x="0" y="0" width="380" height="58" rx="14" fill="#bfdcf7"/>',l:[14,24,"start"]},
+cyto:{nm:"Цитоплазма",d:'<rect x="20" y="56" width="340" height="192" rx="26" fill="#ffe7b0"/>',l:[300,90,"middle"]},
+brush:{nm:"Мікроворсинки",d:Array.from({length:20},(_,i)=>`<rect x="${34+i*16}" y="38" width="9" height="22" rx="4.5" fill="#f6d48e" stroke="#a8823e" stroke-width="1.5"/>`).join(""),l:[366,24,"end"]},
+mem:{nm:"Плазматична мембрана",d:'<rect x="20" y="56" width="340" height="192" rx="26" fill="none" stroke="#a8823e" stroke-width="5"/>',l:[34,238,"start"]},
+ves:{nm:"Секреторні гранули",d:'<g fill="#ffd23f" stroke="#b88a00" stroke-width="2"><circle cx="58" cy="92" r="10"/><circle cx="84" cy="80" r="10"/><circle cx="108" cy="98" r="10"/></g>',l:[22,128,"start"]},
+glyc:{nm:"Гранули глікогену",d:'<g fill="#7a5a2c">'+[[0,0],[9,-5],[-8,-6],[5,9],[-6,8],[14,5],[-14,3],[1,-12]].map(([a,b])=>`<circle cx="${190+a}" cy="${116+b}" r="4"/>`).join("")+"</g>",l:[190,94,"middle"]},
+perox:{nm:"Пероксисома",d:'<g fill="#a8e6cf" stroke="#2a9d8f" stroke-width="2"><circle cx="246" cy="118" r="12"/><circle cx="334" cy="126" r="9"/></g>',l:[246,148,"middle"]},
+nuc:{nm:"Ядро",d:'<ellipse cx="110" cy="186" rx="52" ry="40" fill="#cdb8ef" stroke="#7b4bb7" stroke-width="2.5"/><circle cx="90" cy="176" r="10" fill="#9a7bd0"/>',l:[122,198,"middle"]},
+mito:{nm:"Мітохондрія (матрикс)",d:'<ellipse cx="274" cy="194" rx="50" ry="23" fill="#f9b98a" stroke="#d0662a" stroke-width="3"/><ellipse cx="274" cy="194" rx="43" ry="16" fill="#fcd0aa"/>',l:[274,165,"middle"]},
+imm:{nm:"Кристи (внутрішня мембрана)",d:'<path d="M236 194q6-14 12 0t12 0 12 0 12 0 12 0 12 0" fill="none" stroke="#b9501b" stroke-width="2.6"/>',l:[366,236,"end"]}};
+function cellSVG(keys){let o="",L="";for(const[k,g]of Object.entries(PART)){const hi=keys.includes(k);o+=`<g class="part${hi?" hi":""}">${g.d}</g>`;if(hi){const[x,y,a]=g.l;L+=`<text class="lbl" x="${x}" y="${y}" text-anchor="${a}">${g.nm}</text>`}}
+  return `<svg viewBox="0 0 380 256" role="img" aria-label="Схема клітини з виділеними структурами">${o}${L}</svg>`}
+
+/* ---------- сцена реакції ---------- */
+const SH={circle:s=>`<circle r="${s}"/>`,tri:s=>`<path d="M0 ${-s}L${(s*.95).toFixed(1)} ${(s*.78).toFixed(1)}L${(-s*.95).toFixed(1)} ${(s*.78).toFixed(1)}Z"/>`,sq:s=>`<rect x="${-s*.8}" y="${-s*.8}" width="${s*1.6}" height="${s*1.6}" rx="4"/>`,dia:s=>`<path d="M0 ${-s}L${s} 0L0 ${s}L${-s} 0Z"/>`};
+const ico=k=>`<svg viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)" fill="#ffb020" stroke="#14244a" stroke-width="2">${SH[k](14)}</g></svg>`;
+function smooth(p){let d=`M${p[0][0].toFixed(1)} ${p[0][1].toFixed(1)}`;const n=p.length;
+  for(let i=0;i<n;i++){const a=p[(i-1+n)%n],b=p[i],c=p[(i+1)%n],e=p[(i+2)%n];
+    d+=`C${(b[0]+(c[0]-a[0])/6).toFixed(1)} ${(b[1]+(c[1]-a[1])/6).toFixed(1)} ${(c[0]-(e[0]-b[0])/6).toFixed(1)} ${(c[1]-(e[1]-b[1])/6).toFixed(1)} ${c[0].toFixed(1)} ${c[1].toFixed(1)}`}return d+"Z"}
+function stageSVG(e,key){const R=rng(e.n*31),h=(e.n*47+205)%360,pts=[];
+  for(let i=0;i<12;i++){const a=-Math.PI/2+i*Math.PI/6,r=i===0?64:80+R()*16;pts.push([240+Math.cos(a)*r*1.2,168+Math.sin(a)*r*.92])}
+  const nm=e.sh.replace(/\u00ad/g,""),fs=Math.min(19,190/(nm.length*.6)).toFixed(1);
+  return `<svg viewBox="0 0 480 262" role="img" aria-label="Фермент з активним центром"><defs><radialGradient id="eg${e.n}" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="hsl(${h} 85% 74%)"/><stop offset="1" stop-color="hsl(${h} 70% 34%)"/></radialGradient></defs>
+  <ellipse cx="240" cy="254" rx="100" ry="7" fill="rgba(20,36,74,.18)"/>
+  <g id="enz"><path d="${smooth(pts)}" fill="url(#eg${e.n})"/><g transform="translate(240 104)" fill="#fff8e6" stroke="#14244a" stroke-width="2" stroke-dasharray="5 3">${SH[key](27)}</g>
+  <text x="240" y="196" text-anchor="middle" fill="#fff" style="font:800 ${fs}px Rubik,sans-serif">${esc(nm)}</text></g>
+  <line x1="300" y1="44" x2="266" y2="92" stroke="#14244a" stroke-width="1.5"/><text class="tl" x="304" y="42">активний центр</text>
+  <g id="toks"></g></svg>`}
+function tok(T,label,k,s,fill,x,y){T.insertAdjacentHTML("beforeend",`<g transform="translate(${x} ${y})"><g fill="${fill}" stroke="#14244a" stroke-width="2">${SH[k](s)}</g><text class="tl" y="${s+18}" text-anchor="middle">${esc(label)}</text></g>`);return T.lastElementChild}
+function tw(el,a,b,dur,delay=0){return new Promise(res=>{const set=(x,y)=>el.setAttribute("transform",`translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+  if(RM){set(b[0],b[1]);res();return}const t0=performance.now()+delay;
+  const f=t=>{let k=(t-t0)/dur;if(k<0){requestAnimationFrame(f);return}if(k>1)k=1;const q=k<.5?2*k*k:1-((-2*k+2)**2)/2;set(a[0]+(b[0]-a[0])*q,a[1]+(b[1]-a[1])*q);if(k<1)requestAnimationFrame(f);else res()};requestAnimationFrame(f)})}
+function fade(el,to,dur){return new Promise(res=>{if(RM){el.setAttribute("opacity",to);res();return}const from=+(el.getAttribute("opacity")||1),t0=performance.now();
+  const f=t=>{const k=Math.min(1,(t-t0)/dur);el.setAttribute("opacity",from+(to-from)*k);if(k<1)requestAnimationFrame(f);else res()};requestAnimationFrame(f)})}
+function ring(T){if(RM)return;T.insertAdjacentHTML("beforeend",'<circle cx="240" cy="108" r="10" fill="none" stroke="#ffd23f" stroke-width="5"/>');const c=T.lastElementChild,t0=performance.now();
+  const f=t=>{const k=Math.min(1,(t-t0)/650);c.setAttribute("r",10+70*k);c.setAttribute("opacity",1-k);if(k<1)requestAnimationFrame(f);else c.remove()};requestAnimationFrame(f)}
+async function react(i){const e=D[cur-1],o=RO[i],T=$("#toks"),msg=$("#rmsg");if(busy||!T)return;busy=1;const g=G,gone=()=>g!==G;
+  T.innerHTML="";$$(".sb").forEach(b=>b.classList.remove("ok","bad"));const btn=$(`.sb[data-i="${i}"]`);
+  const key=tok(T,o.lb,o.k,24,"#ffb020",72,66);
+  if(!o.ok){await tw(key,[72,66],[194,70],450);for(const dx of[-7,7,-5,0])await tw(key,[194+(dx?-dx:0),70],[194+dx,70],70);await tw(key,[194,70],[72,66],400);await fade(key,0,250);if(gone())return;
+    btn.classList.add("bad");msg.textContent=`«${o.nm}» не підходить до активного центру: форма й заряди не збігаються. Ферменти специфічні!`;tone("bad");busy=0;return}
+  btn.classList.add("ok");tone("pop");
+  const cos=e.s.slice(1).map((nm,j)=>tok(T,lab(nm),"circle",13,"#c7b6ff",62,164+j*46));
+  msg.textContent="Субстрат звʼязується з активним центром…";
+  await Promise.all([tw(key,[72,66],[240,104],700),...cos.map((c,j)=>tw(c,[62,164+j*46],[240,128],700,120))]);
+  await Promise.all(cos.map(c=>fade(c,0,200)));
+  if(gone())return;
+  msg.textContent="Індукована відповідність: фермент щільно охоплює субстрат і знижує енергію активації…";
+  const z=$("#enz");z.classList.add("clamp");ring(T);await sleep(720);if(gone())return;z.classList.remove("clamp");await fade(key,0,180);
+  const m=e.p.length,ys=m===1?[132]:m===2?[82,182]:[58,134,210],C=["#57c13a","#4ea8ff","#ff8a3d"];
+  const ps=e.p.map((nm,j)=>tok(T,lab(nm),"circle",j?14:18,C[j%3],240,104));
+  await Promise.all(ps.map((p,j)=>tw(p,[240,104],[402,ys[j]],750,j*90)));
+  if(gone())return;
+  msg.textContent="Готово! Продукти відходять, а фермент вільний для наступної молекули.";$("#eqbox").hidden=false;tone("ok");
+  if(!S.react.includes(e.n)){S.react.push(e.n);save();stats();badges();toast("Реакцію запущено! +1 бал")}busy=0}
+
+/* ---------- лабораторія ---------- */
+function act(e,ph,t){const s=e.n===9?.9:1.25,fp=Math.exp(-((ph-e.ph)**2)/(2*s*s)),ft=t<=37?2**((t-37)/10):Math.max(0,1-((t-37)/21)**2);return fp*ft}
+const den=(e,ph,t)=>Math.min(1,Math.max(0,(t-44)/14,(Math.abs(ph-e.ph)-3)/3));
+function chart(svg,x0,x1,f,cx,ticks,u){const W=svg.clientWidth||300,H=150,l=40,r=18,t=12,b=30;svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.setAttribute("height",H);
+  const X=v=>l+(v-x0)/(x1-x0)*(W-l-r),Y=v=>t+(1-v)*(H-t-b);let d="";for(let i=0;i<=120;i++){const v=x0+(x1-x0)*i/120;d+=(i?"L":"M")+X(v).toFixed(1)+" "+Y(f(v)).toFixed(1)}
+  cx=Math.min(x1,Math.max(x0,cx));const cv=f(cx);let g="";for(const v of[0,.5,1])g+=`<line x1="${l}" x2="${W-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e3cb94" stroke-dasharray="${v?"3 3":""}"/><text x="${l-6}" y="${Y(v)+4}" text-anchor="end" fill="#6b5631" style="font:600 13px Nunito,sans-serif">${v*100}%</text>`;
+  for(const v of ticks)g+=`<text x="${X(v)}" y="${H-10}" text-anchor="middle" fill="#6b5631" style="font:600 13px Nunito,sans-serif">${v}</text>`;
+  svg.innerHTML=`${g}<path d="${d}L${X(x1)} ${Y(0)}L${X(x0)} ${Y(0)}Z" fill="rgba(214,58,44,.12)"/><path d="${d}" fill="none" stroke="#d63a2c" stroke-width="3"/><line x1="${X(cx)}" x2="${X(cx)}" y1="${t}" y2="${Y(0)}" stroke="#14244a" stroke-width="1.5" stroke-dasharray="4 3"/><circle cx="${X(cx)}" cy="${Y(cv)}" r="7" fill="#ffd23f" stroke="#14244a" stroke-width="2"/>`}
+function labUpd(){const e=D[cur-1],P=$("#ph"),Tc=$("#tc");if(!P)return;const ph=+P.value,t=+Tc.value,a=act(e,ph,t),d=den(e,ph,t);
+  $("#phv").textContent=dec(ph.toFixed(1));$("#tcv").textContent=t+" °C";$("#actv").textContent=Math.round(a*100);
+  const bar=$("#actbar");bar.style.width=a*100+"%";bar.style.background=a>=.95?"#23913f":a>=.5?"#f0a81c":"#d63a2c";
+  $(".mon svg").style.setProperty("--d",d.toFixed(2));
+  let m;if(a>=.95)m="Оптимум! Фермент працює на повну.";
+  else if(t>=50)m="Денатурація: від нагрівання білок втрачає просторову форму, активний центр руйнується. Охолодження вже не допоможе.";
+  else if(d>.3)m="Такий pH змінює заряди в активному центрі, а сильне відхилення розгортає білок.";
+  else if(t<20)m="Холодно: молекули рухаються повільно, реакція ледь іде. Але фермент цілий: нагрій, і він знову запрацює.";
+  else m=`Активність ${Math.round(a*100)} %. Наблизь умови до оптимальних.`;$("#labmsg").textContent=m;
+  chart($("#chph"),0,14,x=>act(e,x,t),ph,[0,2,4,6,8,10,12,14],"pH");chart($("#cht"),0,80,x=>act(e,ph,x),t,[0,20,37,60,80],"°C");
+  if(a>=.95&&!S.stars.includes(e.n)){S.stars.push(e.n);save();stats();badges();tone("ok");burstAt($("#actv"));toast(`Зірка лабораторії! Оптимум для ферменту «${e.nm}»: pH ≈ ${dec(e.ph)}, ~37 °C.`)}}
+const roLab=new ResizeObserver(()=>labUpd());
+
+/* ---------- панелі картки ---------- */
+const PANES=[
+e=>`<div class="p0"><div class="bigblob">${blob(e.n,{count:70,id:"c"+e.n,bob:1})}</div><div><p class="alt">${esc(e.al)}</p><p class="who">${esc(e.wh)}</p><p><span class="chip">${esc(e.cl)}</span><span class="chip">${esc(e.ec)}</span><span class="chip th">${TH[e.th].n}</span></p><div class="fact"><h3>${I.bulb}Цікавий факт</h3><p>${fmt(e.fa)}</p></div></div></div>`,
+e=>`<div class="where"><div><span>Орган</span><p>${fmt(e.o)}</p></div><div><span>Тканина</span><p>${fmt(e.t)}</p></div><div><span>Клітинна структура</span><p>${fmt(e.c)}</p></div></div><div class="maps"><figure>${bodySVG(e.b)}<figcaption>Де в організмі</figcaption></figure><figure>${cellSVG(e.k)}<figcaption>Де в клітині</figcaption></figure></div>`,
+e=>{const K=["circle","tri","sq","dia"],k=K[e.n%4],R=rng(e.n*13),ot=shuffle(K.filter(x=>x!==k),R);
+  RO=shuffle([{nm:full(e.s[0]),lb:lab(e.s[0]),k,ok:1},{nm:e.dis[0],lb:e.dis[0],k:ot[0]},{nm:e.dis[1],lb:e.dis[1],k:ot[1]}],R);const dn=S.react.includes(e.n);
+  return `<p class="lead">Ферменти специфічні: в активний центр, як ключ у замок, входить лише «свій» субстрат. Обери його!</p><div class="opts3">${RO.map((o,i)=>`<button type="button" class="sb" data-i="${i}">${ico(o.k)}<span>${esc(o.nm)}</span></button>`).join("")}</div><div class="stagebox">${stageSVG(e,k)}</div><p class="rmsg" id="rmsg" aria-live="polite">${dn?"Реакцію вже запущено. Обери субстрат, щоб повторити.":""}</p><div id="eqbox"${dn?"":" hidden"}><p class="eq">${esc(eqText(e))}</p><p class="cd">${fmt(e.cd)}</p></div>`},
+e=>{const ch=CH.filter(c=>c.seq.includes(e.n));return `<p class="why">${fmt(e.why)}</p><div class="nobox"><h3>${I.bulb}Важливо знати</h3><p>${fmt(e.no)}</p></div>${ch.length?`<p class="inch">Цей фермент — ланка в грі «Збери ланцюжок»: ${ch.map(c=>`<b>${esc(c.nm)}</b>`).join(", ")}.</p>`:""}`},
+e=>`<div class="lab"><div class="ctl"><p class="lead">Ферменти — білки, тож їхня робота залежить від умов. Змінюй pH і температуру й знайди оптимум (від 95 %), щоб отримати зірку лабораторії.</p>
+<label for="ph">pH середовища: <b id="phv"></b></label><input id="ph" type="range" min="0" max="14" step="0.1" value="7">
+<div class="pre">${[["Шлунок",2],["Слина",6.8],["Цитоплазма",7.2],["Кишківник",8]].map(([a,v])=>`<button type="button" data-ph="${v}">${a} · ${dec(v)}</button>`).join("")}</div>
+<label for="tc">Температура: <b id="tcv"></b></label><input id="tc" type="range" min="0" max="100" step="1" value="25">
+<div class="pre">${[["Холодильник",4],["Тіло",37],["Гарячка",40],["Окріп",100]].map(([a,v])=>`<button type="button" data-t="${v}">${a} · ${v} °C</button>`).join("")}</div>
+<p class="env">Природне середовище ферменту: <b>${esc(e.env)}</b></p></div>
+<div class="mon">${blob(e.n,{count:46,id:"l"+e.n})}<p class="actv"><b id="actv">0</b> % активності</p><div class="gauge"><i id="actbar"></i></div><p class="labmsg" id="labmsg" aria-live="polite"></p></div>
+<div class="charts"><figure><svg id="chph" class="ch" role="img" aria-label="Графік активності від pH"></svg><figcaption>Активність залежно від pH (за поточної температури)</figcaption></figure><figure><svg id="cht" class="ch" role="img" aria-label="Графік активності від температури"></svg><figcaption>Активність залежно від температури (за поточного pH)</figcaption></figure></div>
+<p class="note">Спрощена навчальна модель: оптимуми наближені, а денатурація залежить ще й від тривалості нагрівання.</p></div>`,
+e=>{const R=rng(e.n*101),ord=shuffle([0,1,2,3],R),sv=S.solved[e.n];
+  return `<p class="qq">${esc(e.q)}</p><div class="qo">${ord.map((i,j)=>`<button type="button" data-q="${i}" class="${sv&&i===0?"ok":""}"${sv?" disabled":""}><i>${"АБВГ"[j]}</i><span>${esc(e.a[i])}</span></button>`).join("")}</div>
+<p class="qmsg" id="qmsg" aria-live="polite"></p><div class="exp" id="qx"${sv?"":" hidden"}><b id="qxh">${sv===2?"Правильно з першої спроби!":"Правильно!"}</b> ${fmt(e.x)}</div>
+<div class="think"><h3>${I.quest}Запитання для роздумів</h3><p>${esc(e.tq)}</p><button type="button" class="btn" id="reveal">Показати відповідь</button><p id="ta" hidden>${fmt(e.ta)}</p></div>`}];
+
+function showCard(n,t=0){cur=n;const e=D[n-1],th=TH[e.th],ov=$("#ov");busy=0;
+  $("#card").style.cssText=`--c:${th.c};--t:${th.t}`;
+  $("#dh").innerHTML=`<div class="med">${n}</div><div class="dt"><p class="dd">${n} грудня · ${th.n}</p><h2 id="ct">${esc(e.nm)}</h2></div><div class="dnav"><button type="button" id="pd" aria-label="Попередній день">‹</button><button type="button" id="nd" aria-label="Наступний день">›</button><button type="button" id="xb" aria-label="Закрити картку">×</button></div>`;
+  ov.hidden=false;document.documentElement.style.overflow="hidden";setTab(t);
+  try{history.replaceState(null,"","#day-"+n)}catch(_){}
+  $("#xb").focus({preventScroll:true})}
+function setTab(t){tab=t;busy=0;G++;const e=D[cur-1];roLab.disconnect();
+  $("#tabs").innerHTML=TABS.map(([nm,ic],i)=>`<button type="button" role="tab" data-t="${i}" aria-selected="${i===t}">${ic}<span>${nm}</span></button>`).join("");
+  $("#pane").innerHTML=PANES[t](e);$("#pane").scrollTop=0;
+  $(`#tabs [data-t="${t}"]`).scrollIntoView({block:"nearest",inline:"nearest"});
+  if(t===4){labUpd();roLab.observe($("#chph"))}
+  $("#prevt").style.visibility=t?"visible":"hidden";$("#tpos").textContent=`Крок ${t+1} з 6`;
+  const nx=$("#nextt");if(t<5)nx.textContent="Далі →";else nx.textContent=cur<24&&unl(cur+1)?`День ${cur+1} →`:"Готово"}
+function closeCard(){$("#ov").hidden=true;document.documentElement.style.overflow="";roLab.disconnect();
+  try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}
+  grid();const b=$(`.door[data-n="${lastDoor||cur}"]`);if(b)b.focus({preventScroll:false})}
+function go(n){if(n<1||n>24)return;if(!unl(n)){toast(`День ${n} ще зачинений: відкриється ${n} грудня.`);tone("bad");return}
+  if(!S.open.includes(n)){S.open.push(n);save();stats();badges();tone("chime")}lastDoor=n;showCard(n,0)}
+
+/* ---------- біозагадка ---------- */
+function answer(btn){const e=D[cur-1],i=+btn.dataset.q;if(S.solved[e.n])return;
+  if(i===0){const first=!S.tries[e.n];S.solved[e.n]=first?2:1;save();btn.classList.add("ok");$$(".qo button").forEach(b=>b.disabled=true);
+    $("#qxh").textContent=first?"Правильно з першої спроби! +3 бали.":"Правильно! +1 бал.";$("#qx").hidden=false;$("#qmsg").textContent="";
+    tone("ok");burstAt(btn);toast(PRAISE[Math.floor(Math.random()*PRAISE.length)]);stats();badges();cert()}
+  else{S.tries[e.n]=(S.tries[e.n]||0)+1;save();btn.classList.add("bad");btn.disabled=true;tone("bad");$("#qmsg").textContent="Не зовсім. Подумай ще: згадай, де працює фермент і що він робить."}}
+
+/* ---------- гра «Ключ до замка» ---------- */
+const M={sel:0,t0:0,h:0,left:0,n:0};
+function match(){clearInterval(M.h);const pool=D.filter(e=>unl(e.n)),seen=new Set();
+  const pick=shuffle(pool.slice()).filter(e=>{const k=full(e.s[0]);if(seen.has(k))return false;seen.add(k);return true}).slice(0,5);
+  if(pick.length<3){$("#match").innerHTML="<p><b>Відкрий хоча б 3 дні, щоб грати.</b></p>";return}
+  M.sel=0;M.t0=0;M.left=pick.length;M.n=pick.length;
+  $("#match").innerHTML=`<div class="mcols"><div class="mcol">${shuffle(pick.slice()).map(e=>`<button type="button" class="mb" data-l="${e.n}">${esc(e.nm)}</button>`).join("")}</div><div class="mcol">${shuffle(pick.slice()).map(e=>`<button type="button" class="mb" data-r="${e.n}">${esc(full(e.s[0]))}</button>`).join("")}</div></div>
+  <div class="mrow"><p id="mt">Час: 0 с${S.best?` · рекорд ${S.best} с`:""}</p><button type="button" class="btn ghost" id="mnew">Новий раунд</button></div>`}
+function mtap(b){if(b.classList.contains("ok"))return;
+  if(!M.t0){M.t0=Date.now();M.h=setInterval(()=>{$("#mt").textContent=`Час: ${Math.round((Date.now()-M.t0)/1000)} с${S.best?` · рекорд ${S.best} с`:""}`},500)}
+  if(b.dataset.l){$$(".mb[data-l]").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");M.sel=+b.dataset.l;tone("pop");return}
+  if(!M.sel){toast("Спершу обери фермент у лівій колонці.");return}
+  const r=+b.dataset.r,l=$(`.mb[data-l="${M.sel}"]`);
+  if(r===M.sel){b.classList.add("ok");l.classList.remove("sel");l.classList.add("ok");M.sel=0;M.left--;tone("ok");
+    if(!M.left){clearInterval(M.h);const s=Math.max(1,Math.round((Date.now()-M.t0)/1000));const rec=!S.best||s<S.best;if(rec){S.best=s;save()}
+      $("#mt").textContent=`Усі ${M.n} пари за ${s} с!${rec?" Новий рекорд!":` Рекорд: ${S.best} с.`}`;burstAt(b);badges()}}
+  else{for(const x of[b,l]){x.classList.remove("bad");void x.offsetWidth;x.classList.add("bad")}tone("bad")}}
+
+/* ---------- гра «Збери ланцюжок» ---------- */
+const CS={id:"",pos:0};
+function chainPick(){const ok=c=>c.seq.every(unl);
+  if(!CS.id||!ok(CH.find(c=>c.id===CS.id)))CS.id=(CH.find(ok)||{}).id||"";
+  $("#cpick").innerHTML=CH.map(c=>`<button type="button" data-c="${c.id}" aria-pressed="${c.id===CS.id}" class="${S.chains.includes(c.id)?"done":""}"${ok(c)?"":" disabled"} title="${ok(c)?"":"Відкриється, коли настануть усі потрібні дні"}">${esc(c.nm)}</button>`).join("");chain()}
+function chain(){const c=CH.find(x=>x.id===CS.id);CS.pos=0;
+  if(!c){$("#chain").innerHTML="<p><b>Ланцюжки стануть доступні, коли відкриються потрібні дні.</b></p>";return}
+  const extra=shuffle(D.filter(e=>unl(e.n)&&!c.seq.includes(e.n))).slice(0,2).map(e=>e.n);
+  $("#chain").innerHTML=`<div class="seq" id="seq" aria-live="polite"><span class="ph">Тут зʼявиться твій ланцюжок (${c.seq.length} кроків)</span></div><div class="pool">${shuffle([...c.seq,...extra]).map(n=>`<button type="button" class="cb" data-cn="${n}">${esc(D[n-1].nm)}</button>`).join("")}</div><p class="cmsg" id="cmsg"></p>`}
+function ctap(b){const c=CH.find(x=>x.id===CS.id),n=+b.dataset.cn,m=$("#cmsg");
+  if(n===c.seq[CS.pos]){const q=$("#seq");if(!CS.pos)q.innerHTML="";q.insertAdjacentHTML("beforeend",`${CS.pos?'<span class="a">→</span>':""}<span class="s">${esc(D[n-1].nm)}</span>`);b.remove();CS.pos++;tone("pop");m.textContent="";
+    if(CS.pos===c.seq.length){m.textContent="Ланцюжок зібрано! "+c.tx;tone("ok");burstAt(q);if(!S.chains.includes(c.id)){S.chains.push(c.id);save();badges()}$(`#cpick [data-c="${c.id}"]`).classList.add("done")}}
+  else{b.classList.remove("bad");void b.offsetWidth;b.classList.add("bad");tone("bad");m.textContent=c.seq.includes(n)?"Рано! Цей фермент працює пізніше: спершу знайди попередній крок.":`«${D[n-1].nm}» не з цього шляху.`}}
+
+/* ---------- нагороди й сертифікат ---------- */
+const thDone=k=>D.filter(e=>e.th===k).every(e=>S.solved[e.n]);
+const BD=[
+{id:"first",nm:"Перші дверцята",d:"Відкрий перший день",c:"#f0a81c",ok:()=>S.open.length>0},
+{id:"dig",nm:"Майстер травлення",d:"Розгадай усі загадки травлення",c:TH.dig.c,ok:()=>thDone("dig")},
+{id:"met",nm:"Метаболічний маг",d:"Розгадай загадки метаболізму",c:TH.met.c,ok:()=>thDone("met")},
+{id:"en",nm:"Енергетик",d:"Розгадай загадки енергетики",c:TH.en.c,ok:()=>thDone("en")},
+{id:"def",nm:"Захисник клітини",d:"Розгадай загадки захисту",c:TH.def.c,ok:()=>thDone("def")},
+{id:"gen",nm:"Хранитель геному",d:"Розгадай загадку дня 24",c:TH.gen.c,ok:()=>thDone("gen")},
+{id:"lab",nm:"Лаборант",d:"Знайди оптимум для 5 ферментів",c:"#4ea8ff",ok:()=>S.stars.length>=5},
+{id:"key",nm:"Ключ до замка",d:"Пройди гру за 30 секунд",c:"#ff8a3d",ok:()=>S.best>0&&S.best<=30},
+{id:"chain",nm:"Метаболічний інженер",d:"Збери всі 5 ланцюжків",c:"#12909a",ok:()=>S.chains.length>=CH.length},
+{id:"kr",nm:"Майстер кросенсів",d:"Пройди «Перевір себе» в обох кросенсах",c:"#57c13a",ok:()=>[1,2].every(i=>((S.kr[i]||{}).q||[]).length>=12)},
+{id:"all",nm:"Знавець ферментів",d:"Розгадай усі 24 біозагадки",c:"#d63a2c",ok:()=>solvedN()>=24}];
+const medal=(c,on)=>`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 2h10l5 18H25zM34 2h10l-5 18H29z" fill="${on?"#d63a2c":"#8a8f9c"}"/><circle cx="32" cy="40" r="20" fill="${on?c:"#6c7384"}" stroke="${on?"#ffd23f":"#9aa0ad"}" stroke-width="4"/><path d="M32 29l3.2 6.6 7.2.9-5.3 5 1.4 7.1-6.5-3.6-6.5 3.6 1.4-7.1-5.3-5 7.2-.9z" fill="${on?"#fff8e0":"#a7adb9"}"/></svg>`;
+let bdInit=false;
+function badges(){let fresh=null;for(const b of BD){if(b.ok()&&!S.bd.includes(b.id)){S.bd.push(b.id);if(bdInit)fresh=b}}
+  if(fresh){save();setTimeout(()=>{toast(`Нова нагорода: «${fresh.nm}»!`);tone("ok");burst(innerWidth/2,innerHeight*.35,110)},700)}
+  $("#badges").innerHTML=BD.map(b=>{const on=S.bd.includes(b.id);return `<div class="bd${on?"":" off"}">${medal(b.c,on)}<b>${b.nm}</b><span>${on?"Отримано":b.d}</span></div>`}).join("");bdInit=true}
+function cert(){const s=solvedN(),c=$("#cert");
+  if(s<24){c.innerHTML=`<h3>Сертифікат знавця ферментів</h3><p>Розгадай усі 24 біозагадки, щоб отримати сертифікат. Зараз: <b>${s} з 24</b>.</p><div class="cbar"><i style="width:${s/24*100}%"></i></div>`;return}
+  c.innerHTML=`<h3>Сертифікат знавця ферментативного каталізу</h3><p class="who" id="cname">${esc(S.name||"Юний біохімік")}</p><p>розгадує всі 24 біозагадки Біоадвенткалендаря й набирає <b>${pts()} балів з 144</b>. Грудень 2026.</p><label for="nm" style="font-weight:800;display:block;margin-top:10px">Імʼя для сертифіката</label><input id="nm" value="${esc(S.name)}" maxlength="40" autocomplete="name"><p style="font-size:14px;margin:10px 0 0">Зроби знімок екрана, щоб зберегти сертифікат.</p>`}
+
+/* ---------- шпаргалка ---------- */
+function table(){$("#tbl tbody").innerHTML=D.map(e=>`<tr><td>${e.n}</td><td><b>${esc(e.nm)}</b><br><small>${esc(e.cl)}</small></td><td>${esc(e.o)}<br><small>${esc(e.c)}</small></td><td>${esc(eqText(e))}</td></tr>`).join("")}
+addEventListener("claude:export",ev=>ev.detail.setRows("#tbl",D.map(e=>({"№":e.n,"Фермент":e.nm,"Клас":e.cl,"Орган":e.o,"Тканина":e.t,"Клітинна структура":e.c,"Реакція":eqText(e),"Чому важливо":e.why,"Біозагадка":e.q,"Відповідь":e.a[0],"Відкрито":S.open.includes(e.n)?"так":"ні","Загадку розгадано":S.solved[e.n]?"так":"ні"}))));
+
+/* ---------- біокросенси ---------- */
+const KP=[[1,2],[2,3],[1,4],[2,5],[3,6],[4,5],[5,6],[4,7],[5,8],[6,9],[7,8],[8,9]];
+const KG={cold:["Холоднокровні","#2f6fd0"],warm:["Теплокровні","#d63a2c"],mid:["Тема","#a87c00"],mask:["Маскування","#2b9348"],scare:["Відлякування","#6c44bb"],warn:["Попередження","#e8641a"],season:["Сезонна зміна","#2f6fd0"],hunt:["Маскування хижака","#8a5a2b"],chg:["Зміна кольору","#12909a"]};
+const KR=[
+{mid:"Температура тіла",nm:"Пойкілотермні й гомойотермні тварини",sc:"a",
+o:["Температура тіла: пойкілотермні й гомойотермні тварини","Способи дихання тварин","Розмноження хребетних","Харчові ланцюги"],
+h:"Зверни увагу на ящірку, яка гріється на сонці, і на тремтіння від холоду. Що регулюють обидві?",
+c:[
+{t:"Риба",g:"cold",f:"Температура тіла риби майже така сама, як у води: зябра постійно віддають тепло воді."},
+{t:"Ящірка гріється на сонці",g:"cold",f:"Ящірка регулює температуру поведінкою: вранці гріється на камені, а в спеку ховається в тінь. Нагріта, вона бігає швидше."},
+{t:"Жаба взимку заціпеніла",g:"cold",f:"Узимку жаби зариваються в мул чи під листя, і обмін речовин майже зупиняється. Деревна жаба з Північної Америки навіть переживає часткове замерзання: глюкоза в клітинах діє як антифриз."},
+{t:"Комаха",g:"cold",f:"Комахи холоднокровні, але джмелі перед злетом «тремтять» мʼязами крил і розігрівають груди приблизно до 30 °C."},
+{t:"Темпера\u00adтура тіла",g:"mid",f:"Пойкілотермні (холоднокровні) тварини мають температуру тіла, що залежить від довкілля. Гомойотермні (теплокровні) — птахи й ссавці — підтримують сталу: у людини ≈ 36,6 °C, у птахів ≈ 40–42 °C."},
+{t:"Тремтіння, бурий жир",g:"warm",f:"Тремтіння — дрібні скорочення мʼязів, що дають тепло. Бурий жир, багатий на мітохондрії, перетворює енергію жиру прямо на тепло; його багато в немовлят і тварин, що впадають у сплячку."},
+{t:"Пірʼя птаха",g:"warm",f:"Пух під контурним пірʼям утримує повітря — чудовий теплоізолятор. Узимку птахи настовбурчують пірʼя, щоб шар повітря став товщим."},
+{t:"Хутро ссавця",g:"warm",f:"Густий підшерсток утримує повітря й зберігає тепло. До зими хутро багатьох звірів стає густішим."},
+{t:"Чотири\u00adкамерне серце",g:"warm",f:"У птахів і ссавців серце чотирикамерне: артеріальна й венозна кров не змішуються. Цікаво, що в крокодилів серце теж чотирикамерне, хоча вони холоднокровні."}],
+l:[
+"Обидві тварини пойкілотермні: температура їхнього тіла залежить від довкілля — води чи повітря.",
+"Плазун і земноводне залежать від тепла ззовні: у теплі ящірка активна, а в холод жаба впадає в заціпеніння.",
+"Холоднокровні тварини без власного «обігрівача»: температура тіла риби й комахи майже дорівнює температурі довкілля.",
+"Ящірка регулює температуру тіла поведінкою: виходить на сонце або ховається в тінь.",
+"Дві відповіді на холод: жаба сповільнює обмін речовин і завмирає, а теплокровні тварини самі виробляють тепло — тремтінням і бурим жиром.",
+"Температура тіла комах залежить від довкілля, але джмелі й бджоли перед польотом розігрівають мʼязи тремтінням.",
+"Теплокровні підтримують сталу температуру, виробляючи тепло. У бурому жирі протони обходять АТФ-синтазу (день 21), і енергія виділяється як тепло.",
+"Обидва вміють літати: у комахи крила — вирости покривів тіла, у птаха — видозмінені передні кінцівки, вкриті пірʼям.",
+"Хутро утримує шар повітря й зберігає тепло: так ссавці підтримують сталу температуру тіла.",
+"Виробляти багато тепла можна лише з великою кількістю кисню: чотирикамерне серце не змішує кров і швидко доставляє O₂ до тканин.",
+"Теплоізоляційні покриви теплокровних: пірʼя в птахів і шерсть у ссавців. Обидва утворені з рогової речовини (кератину).",
+"Ознаки ссавців як теплокровних тварин: хутро зберігає тепло, а чотирикамерне серце забезпечує інтенсивний обмін речовин."]},
+{mid:"Хижак — жертва",nm:"Захисне забарвлення та мімікрія",sc:"b",
+o:["Хижак — жертва: захисне забарвлення та мімікрія","Сезонні міграції тварин","Симбіоз і співпраця","Розмноження комах"],
+h:"Кожна істота тут або ховається, або лякає, або попереджає. Від кого чи на кого?",
+c:[
+{t:"Паличник серед гілок",g:"mask",f:"Паличник довгий, тонкий і бурий, як гілочка, а вдень майже не рухається. Це мімікрія під предмет."},
+{t:"Метелик-каліма, схожий на лист",g:"mask",f:"Зі складеними крилами каліма схожа на сухий лист — навіть з «прожилкою» й «черешком». Верхній бік крил при цьому яскравий."},
+{t:"«Очі» на крилах павиного ока",g:"scare",f:"Сидячи, метелик ховає «очі». Коли наближається птах, він різко розкриває крила й лякає його великими плямами."},
+{t:"Білий заєць узимку",g:"season",f:"Заєць-біляк линяє двічі на рік: узимку він білий, а влітку сіро-бурий. Це сезонна зміна забарвлення."},
+{t:"Хижак — жертва",g:"mid",f:"Захисне забарвлення й мімікрія виникли внаслідок природного добору у стосунках «хижак — жертва». Маскування, відлякування й попередження — різні способи вижити або непомітно вполювати."},
+{t:"Оса, сонечко",g:"warn",f:"Попереджувальне забарвлення: смуги оси сигналізують про жало, а червоні плями сонечка — про їдку гірку рідину. Нешкідливі мухи-дзюрчалки наслідують осу — це мімікрія."},
+{t:"Смуги тигра",g:"hunt",f:"Смуги розбивають контур тіла в траві й тіні. Багато тварин, на яких полює тигр, погано розрізняють червоний і зелений, тож оранжевий тигр для них зливається з зеленню."},
+{t:"Камбала на дні",g:"chg",f:"Камбала лежить на боці, обидва ока — на одному боці голови. Вона змінює колір і візерунок під дно."},
+{t:"Павук-квіткар на квітці",g:"hunt",f:"Павук-квіткар не плете павутини: він сидить у квітці й чатує на комах-запилювачів. Він може поступово змінювати колір з білого на жовтий і навпаки."}],
+l:[
+"Обидві комахи маскуються, бо схожі на частини рослин (мімікрія під предмети).",
+"Обидва — метелики. Одні ховаються, інші відлякують птахів «очима» на крилах.",
+"Маскування: паличник зливається з гілками, а білий заєць — зі снігом.",
+"Жертва ховається від хижака: птах не впізнає метелика, складеного як сухий лист.",
+"Відлякувальне й попереджувальне забарвлення: «очі» лякають птахів, а смуги оси та плями сонечка попереджають, що вони небезпечні або несмачні.",
+"Біле зимове хутро ховає зайця-жертву від лисиці й вовка на снігу.",
+"Попередження працює, бо хижаки вчаться: птах, який раз отримав жало оси чи скуштував гірке сонечко, більше їх не чіпає.",
+"Ссавці, забарвлення яких збігається з тлом: білий заєць на снігу, смугастий тигр у траві й тіні.",
+"Камбала — і хижак, і жертва: лежачи на дні, вона ховається від ворогів і непомітно чатує на здобич.",
+"Яскраві кольори з різною метою: оса й сонечко попереджають, а павук-квіткар ховається в яскравій квітці й полює саме на комах.",
+"Маскування хижаків: тигр ховається в траві, камбала — на піщаному дні, і обидва непомітно підстерігають здобич.",
+"Підлаштовуються під тло: камбала змінює візерунок під дно, а павук-квіткар — колір під квітку."]}];
+
+/* ілюстрації кросенсів: 120×96, світло зліва згори */
+const B3H='<path d="M58 46Q34 6 12 18Q2 34 14 48Q34 58 58 52Z" fill="#c8352b" stroke="#4a1510" stroke-width="2.5"/><path d="M58 52Q36 54 28 68Q28 86 44 84Q56 76 58 56Z" fill="#9e261d" stroke="#4a1510" stroke-width="2.5"/><circle cx="27" cy="30" r="11" fill="#f5d36b"/><circle cx="27" cy="30" r="8" fill="#3b6fe0"/><circle cx="27" cy="30" r="4.8" fill="#1a1a2e"/><circle cx="25" cy="28" r="1.6" fill="#fff"/><circle cx="41" cy="72" r="7" fill="#2a2440"/><circle cx="41" cy="72" r="4.5" fill="#6aa3ff"/><circle cx="41" cy="72" r="2.4" fill="#14142a"/><circle cx="16" cy="22" r="1.4" fill="#fff"/><circle cx="12" cy="31" r="1.2" fill="#fff"/>';
+const PET=Array.from({length:12},(_,i)=>`<ellipse cx="60" cy="27" rx="6" ry="14" transform="rotate(${i*30} 60 48)"/>`).join("");
+const lg=(id,a,b)=>`<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
+const SC={
+a1:`<defs>${lg("ga1","#6cc6f0","#1d6db0")}</defs><rect width="120" height="96" fill="url(#ga1)"/><path d="M0 84Q30 76 60 82T120 80V96H0Z" fill="#e5c98f"/><path d="M14 92Q8 72 16 58M22 92Q26 76 20 64" stroke="#2f9a4a" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M32 48L12 34L17 48L12 62Z" fill="#e8641a"/><path d="M52 34Q60 20 72 36Z" fill="#e8641a"/><path d="M56 60Q60 72 70 62Z" fill="#e8641a"/><path d="M30 48Q54 24 86 42Q93 46 95 48Q93 51 86 55Q54 72 30 48Z" fill="#ff8f2e"/><path d="M40 52Q62 66 88 53Q62 58 40 52Z" fill="#ffd28c"/><path d="M48 43q4 4 0 9M56 41q4 5 0 11M64 41q4 5 0 11" stroke="#e8741f" stroke-width="1.6" fill="none"/><path d="M74 40Q70 48 74 56" stroke="#c2510f" stroke-width="2" fill="none"/><circle cx="83" cy="45" r="4" fill="#fff"/><circle cx="84" cy="45" r="2" fill="#14244a"/><g fill="none" stroke="#fff" stroke-width="1.6" opacity=".85"><circle cx="100" cy="34" r="3"/><circle cx="106" cy="24" r="2.2"/><circle cx="101" cy="15" r="1.6"/></g>`,
+a2:`<defs>${lg("ga2","#8fd3ff","#ffe0a0")}</defs><rect width="120" height="96" fill="url(#ga2)"/><g stroke="#ffcf3a" stroke-width="3" stroke-linecap="round"><path d="M98 4v5M98 35v5M80 22h5M111 22h5M85 9l3 3M108 32l3 3M85 35l3-3M108 12l3-3"/></g><circle cx="98" cy="22" r="10" fill="#fff3a0"/><path d="M0 96Q6 64 46 60Q88 56 120 90V96Z" fill="#a08a74"/><path d="M12 76Q30 63 52 63Q80 61 100 72Q72 66 52 68Q30 68 12 76Z" fill="#c3ae96"/><g stroke="#fff" stroke-width="2" fill="none" opacity=".9" stroke-linecap="round"><path d="M48 50q3-4 0-8t0-8M62 48q3-4 0-8t0-8M76 50q3-4 0-8t0-8"/></g><path d="M44 66Q28 62 20 72Q16 80 26 80Q22 74 28 71Q34 68 44 70Z" fill="#3c9a3f"/><g stroke="#3c9a3f" stroke-width="3.4" stroke-linecap="round" fill="none"><path d="M70 62l5-8M70 70l5 8M50 62l-6-7M50 70l-6 7"/></g><ellipse cx="60" cy="66" rx="18" ry="7" fill="#4cb84f"/><path d="M74 61Q88 60 92 66Q88 72 74 71Z" fill="#4cb84f"/><g fill="#a5e584"><circle cx="54" cy="66" r="2"/><circle cx="62" cy="64" r="1.8"/><circle cx="67" cy="68" r="1.6"/><circle cx="48" cy="67" r="1.5"/></g><circle cx="85" cy="63.5" r="1.4" fill="#14244a"/><circle cx="85" cy="68.5" r="1.4" fill="#14244a"/>`,
+a3:`<defs>${lg("ga3","#5aa0d6","#245f99")}</defs><rect width="120" height="96" fill="#dcefff"/><rect y="30" width="120" height="66" fill="url(#ga3)"/><rect y="20" width="120" height="12" fill="#cfeaff"/><path d="M18 20l6 6-4 6M68 20l-5 5 6 7M102 21l4 5-3 6" stroke="#8fc2e6" stroke-width="1.5" fill="none"/><path d="M0 10Q20 6 40 12T80 10T120 12V21H0Z" fill="#fff"/><path d="M0 84Q30 78 60 82T120 80V96H0Z" fill="#6b4f33"/><g fill="#fff" opacity=".6"><circle cx="20" cy="50" r="1.5"/><circle cx="96" cy="44" r="2"/><circle cx="40" cy="40" r="1.2"/></g><ellipse cx="60" cy="80" rx="20" ry="10" fill="#7fae64"/><ellipse cx="60" cy="84" rx="11" ry="4" fill="#b9d79a"/><circle cx="50" cy="70" r="6.5" fill="#7fae64"/><circle cx="70" cy="70" r="6.5" fill="#7fae64"/><path d="M46 70q4 3 8 0M66 70q4 3 8 0" stroke="#2d4a22" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M53 79q7 3 14 0" stroke="#2d4a22" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M44 88q-6 2-9 0M76 88q6 2 9 0" stroke="#7fae64" stroke-width="4" stroke-linecap="round" fill="none"/><text x="80" y="64" fill="#fff" style="font:800 10px Rubik,sans-serif">z</text><text x="87" y="55" fill="#fff" style="font:800 13px Rubik,sans-serif">z</text>`,
+a4:`<defs>${lg("ga4","#d9f2c4","#93cf6e")}<clipPath id="ca4"><ellipse cx="64" cy="54" rx="22" ry="15"/></clipPath></defs><rect width="120" height="96" fill="url(#ga4)"/><path d="M22 96Q20 86 22 78" stroke="#3f8f2e" stroke-width="3" fill="none"/><g fill="#ff8fb1"><circle cx="22" cy="68" r="6"/><circle cx="30" cy="74" r="6"/><circle cx="27" cy="83" r="6"/><circle cx="17" cy="83" r="6"/><circle cx="14" cy="74" r="6"/></g><circle cx="22" cy="76" r="5" fill="#ffd23f"/><g fill="#fff" fill-opacity=".75" stroke="#8cc3e6" stroke-width="1.5"><ellipse cx="58" cy="34" rx="13" ry="8" transform="rotate(-25 58 34)"/><ellipse cx="72" cy="33" rx="12" ry="7" transform="rotate(20 72 33)"/></g><g stroke="#222" stroke-width="2.2" stroke-linecap="round"><path d="M56 66l-4 8M64 68v9M72 66l4 8"/></g><ellipse cx="64" cy="54" rx="22" ry="15" fill="#ffc928"/><g clip-path="url(#ca4)" fill="#222"><rect x="55" y="36" width="7" height="40"/><rect x="69" y="36" width="7" height="40"/><rect x="83" y="36" width="8" height="40"/></g><ellipse cx="58" cy="47" rx="8" ry="3.5" fill="#fff" opacity=".35"/><path d="M85 51l8 3-8 3z" fill="#222"/><circle cx="40" cy="55" r="10" fill="#2a2a2a"/><circle cx="36.5" cy="52" r="2.4" fill="#fff"/><path d="M36 47q-4-8-10-10M42 46q0-8 4-12" stroke="#2a2a2a" stroke-width="2" fill="none" stroke-linecap="round"/><g stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M98 42h12M100 52h14M98 62h12"/></g>`,
+a5:`<defs>${lg("ga5","#ffe27a","#f0a81c")}</defs><rect width="120" height="96" fill="url(#ga5)"/><g stroke="#2f6fd0" stroke-width="3.2" stroke-linecap="round" fill="none" transform="translate(26 48)"><path d="M0-15V15M-13-7.5 13 7.5M-13 7.5 13-7.5"/><path d="M-4-11 0-7 4-11M-4 11 0 7 4 11"/></g><path d="M94 64Q80 60 84 46Q86 38 92 32Q92 42 98 44Q104 48 102 56Q100 64 94 64Z" fill="#e8402c"/><path d="M94 62Q88 60 89 53Q90 48 94 45Q95 51 98 53Q99 59 94 62Z" fill="#ffd23f"/><rect x="53" y="8" width="14" height="64" rx="7" fill="#fff" stroke="#14244a" stroke-width="2.5"/><rect x="57" y="28" width="6" height="44" fill="#e8402c"/><circle cx="60" cy="77" r="12" fill="#e8402c" stroke="#14244a" stroke-width="2.5"/><circle cx="56" cy="73" r="3" fill="#fff" opacity=".6"/><path d="M67 18h5M67 28h5M67 38h5M67 48h5M67 58h5" stroke="#14244a" stroke-width="2"/>`,
+a6:`<defs>${lg("ga6","#ffe6d3","#ffb08a")}</defs><rect width="120" height="96" fill="url(#ga6)"/><path d="M12 36q-6 14 0 30M5 30q-8 20 0 42" stroke="#9a5424" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="50" cy="50" r="32" fill="#a8622f" stroke="#7a4219" stroke-width="3"/><g fill="#f6d595"><circle cx="38" cy="38" r="7"/><circle cx="58" cy="34" r="5"/><circle cx="64" cy="54" r="7"/><circle cx="40" cy="62" r="5.5"/><circle cx="52" cy="50" r="4"/><circle cx="66" cy="70" r="3.5"/></g><g fill="#ff9447" stroke="#7a4219" stroke-width="1"><ellipse cx="30" cy="52" rx="6" ry="3.2"/><ellipse cx="48" cy="72" rx="6" ry="3.2"/><ellipse cx="72" cy="40" rx="6" ry="3.2" transform="rotate(-30 72 40)"/><ellipse cx="50" cy="24" rx="6" ry="3.2"/></g><g stroke="#7a4219" stroke-width="1" fill="none"><path d="M26 52l2-2 2 4 2-4 2 2M44 72l2-2 2 4 2-4 2 2M46 24l2-2 2 4 2-4 2 2"/></g><g stroke="#e8402c" stroke-width="3.2" fill="none" stroke-linecap="round"><path d="M94 74q-5-6 0-12t0-12 0-12 0-12"/><path d="M106 74q-5-6 0-12t0-12 0-12 0-12"/></g>`,
+a7:`<defs>${lg("ga7","#ece6ff","#b7a6f0")}<linearGradient id="fa7" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1d5fc4"/><stop offset="1" stop-color="#63c0ff"/></linearGradient></defs><rect width="120" height="96" fill="url(#ga7)"/><path d="M30 84Q28 52 58 30Q80 14 100 8Q98 28 84 48Q64 74 30 84Z" fill="url(#fa7)"/><g stroke="#cfe7ff" stroke-width="1.2" opacity=".75" fill="none"><path d="M42 72l-8-12M50 64l-8-14M58 56l-6-16M66 48l-4-16M74 40l-2-14M82 32l0-14M48 70l12 4M56 62l14 4M64 54l14 2M72 46l14 0M80 38l12-2"/></g><path d="M60 54l10-2M46 68l8 2" stroke="#ece6ff" stroke-width="2.6"/><path d="M24 92Q34 58 62 34Q82 18 102 6" stroke="#f7f4ff" stroke-width="2.6" fill="none" stroke-linecap="round"/><g fill="#fff"><circle cx="26" cy="86" r="4.5"/><circle cx="32" cy="81" r="3.2"/><circle cx="21" cy="80" r="3"/><circle cx="30" cy="89" r="3"/></g>`,
+a8:`<defs>${lg("ga8","#cfe6ff","#8fbde6")}</defs><rect width="120" height="96" fill="url(#ga8)"/><g fill="#fff" opacity=".9"><circle cx="10" cy="14" r="2"/><circle cx="108" cy="12" r="2.2"/><circle cx="16" cy="70" r="1.8"/><circle cx="104" cy="64" r="2"/><circle cx="98" cy="86" r="1.6"/><circle cx="12" cy="40" r="1.4"/></g><path d="M28 44L38 12L54 32H66L82 12L92 44Q94 62 76 74L60 86L44 74Q26 62 28 44Z" fill="#f07c1e"/><path d="M60 32H66L82 12L92 44Q94 62 76 74L60 86Z" fill="#c9600f" opacity=".35"/><path d="M38 20L48 31L33 38Z" fill="#ffd9b8"/><path d="M82 20L72 31L87 38Z" fill="#f3c9a5"/><path d="M28 50Q44 52 52 66L60 86L44 74Q28 64 28 50Z" fill="#fff"/><path d="M92 50Q76 52 68 66L60 86L76 74Q92 64 92 50Z" fill="#eef2f8"/><path d="M28 50l-7 3 6 3-5 5 8 0zM92 50l7 3-6 3 5 5-8 0z" fill="#fff"/><ellipse cx="47" cy="50" rx="3.6" ry="4.6" fill="#1a1a1a"/><ellipse cx="73" cy="50" rx="3.6" ry="4.6" fill="#1a1a1a"/><circle cx="46" cy="48.5" r="1.2" fill="#fff"/><circle cx="72" cy="48.5" r="1.2" fill="#fff"/><path d="M55 37l5 6 5-6" stroke="#c75f12" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="60" cy="81" rx="5" ry="3.6" fill="#1a1a1a"/>`,
+a9:`<defs>${lg("ga9","#ffe6ec","#ffb3c2")}<clipPath id="ca9"><path d="M60 88C22 62 18 34 36 26C48 21 57 28 60 34C63 28 72 21 84 26C102 34 98 62 60 88Z"/></clipPath></defs><rect width="120" height="96" fill="url(#ga9)"/><path d="M68 32Q68 10 84 10Q96 10 96 22" stroke="#d93a3a" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M52 32Q52 14 36 12" stroke="#3a64c0" stroke-width="8" fill="none" stroke-linecap="round"/><g clip-path="url(#ca9)"><rect width="60" height="50" fill="#5b86e0"/><rect y="50" width="60" height="46" fill="#3a64c0"/><rect x="60" width="60" height="50" fill="#ee5a5a"/><rect x="60" y="50" width="60" height="46" fill="#cf3434"/><path d="M60 30V90M20 50H100" stroke="#fff" stroke-width="3"/><ellipse cx="38" cy="38" rx="8" ry="4" fill="#fff" opacity=".35" transform="rotate(-35 38 38)"/></g><path d="M60 88C22 62 18 34 36 26C48 21 57 28 60 34C63 28 72 21 84 26C102 34 98 62 60 88Z" fill="none" stroke="#8a1c2c" stroke-width="2.5"/>`,
+b1:`<defs>${lg("gb1","#e4f4d0","#a6d488")}</defs><rect width="120" height="96" fill="url(#gb1)"/><g stroke="#7a5630" stroke-linecap="round" fill="none"><path d="M-4 22Q50 32 124 12" stroke-width="5"/><path d="M40 27Q46 54 36 100" stroke-width="5"/><path d="M90 18Q98 52 114 100" stroke-width="5"/><path d="M42 48Q56 44 66 52" stroke-width="3"/><path d="M98 48Q86 58 82 72" stroke-width="3"/></g><g fill="#5fae3f"><path d="M18 23q6-11 15-6q-6 9-15 6z"/><path d="M104 15q8-9 15-2q-8 7-15 2z"/><path d="M66 52q11-2 13 7q-11 2-13-7z"/><path d="M82 72q-10 2-12 10q10 0 12-10z"/></g><g stroke="#a27a48" stroke-width="1.6" fill="none" stroke-linecap="round"><path d="M84 50l-2 11-5 6M84 50l6 9 1 8M72 57l-9 7-2 8M72 57l4 11 5 4M60 64l-10 2-6 8M60 64l2 12 5 5M92 45l10-3 9 3M92 45l12-9M92 45l14-5"/></g><path d="M50 70L93 44" stroke="#a27a48" stroke-width="4.2" stroke-linecap="round"/><circle cx="91.5" cy="44.5" r="1.3" fill="#2a1a08"/>`,
+b2:`<defs>${lg("gb2","#fdebc6","#e9b062")}<linearGradient id="kb2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c98a44"/><stop offset="1" stop-color="#7c4b1f"/></linearGradient></defs><rect width="120" height="96" fill="url(#gb2)"/><path d="M-4 14Q60 4 124 16" stroke="#6b4a2a" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M30 11V24" stroke="#8a5a28" stroke-width="2"/><path d="M30 24Q14 34 17 54Q21 70 32 78Q43 66 44 50Q44 32 30 24Z" fill="#c98a44"/><path d="M30 26Q32 50 32 76" stroke="#8a5a28" stroke-width="1.5" fill="none"/><g stroke="#8a5a28" stroke-width="1" fill="none"><path d="M31 40l8-5M31 52l9-5M31 64l8-4M31 46l-9-5M31 58l-10-4"/></g><path d="M70 22Q92 30 92 56Q90 78 70 90L67 82Q52 68 52 50Q52 32 70 22Z" fill="url(#kb2)"/><path d="M70 24Q70 56 68 86" stroke="#4f2c0e" stroke-width="1.7" fill="none"/><g stroke="#4f2c0e" stroke-width="1.1" fill="none" opacity=".8"><path d="M70 36l11-6M70 48l14-6M70 60l13-4M69 72l10-2M70 42l-11-6M70 56l-13-5M69 68l-10-2"/></g><path d="M69 90l4 6" stroke="#7c4b1f" stroke-width="2.4" stroke-linecap="round"/><circle cx="80" cy="64" r="2.4" fill="#ecc78f"/><circle cx="60" cy="42" r="1.8" fill="#ecc78f"/><ellipse cx="71" cy="19" rx="3" ry="4" fill="#3a2410"/><path d="M70 16q-3-6-8-9M72 16q3-6 8-9" stroke="#3a2410" stroke-width="1.2" fill="none"/>`,
+b3:`<defs>${lg("gb3","#e7f3ff","#a9d2ff")}</defs><rect width="120" height="96" fill="url(#gb3)"/>${B3H}<g transform="matrix(-1 0 0 1 120 0)">${B3H}</g><ellipse cx="60" cy="54" rx="3.6" ry="17" fill="#2a1a14"/><circle cx="60" cy="36" r="4.2" fill="#2a1a14"/><path d="M58 33q-6-12-12-17M62 33q6-12 12-17" stroke="#2a1a14" stroke-width="1.6" fill="none"/><circle cx="46" cy="16" r="2" fill="#2a1a14"/><circle cx="74" cy="16" r="2" fill="#2a1a14"/>`,
+b4:`<defs>${lg("gb4","#bcd5ef","#9dbde2")}</defs><rect width="120" height="96" fill="url(#gb4)"/><g fill="#fff"><circle cx="14" cy="14" r="2"/><circle cx="34" cy="32" r="1.6"/><circle cx="104" cy="12" r="2"/><circle cx="110" cy="42" r="1.6"/><circle cx="18" cy="52" r="1.5"/><circle cx="54" cy="10" r="1.4"/></g><path d="M0 74Q40 64 72 72T120 68V96H0Z" fill="#fff"/><ellipse cx="62" cy="82" rx="28" ry="4" fill="#cdd9e8"/><circle cx="36" cy="66" r="6" fill="#fff" stroke="#c9d6e6"/><ellipse cx="58" cy="66" rx="22" ry="15" fill="#fff" stroke="#c9d6e6"/><path d="M58 81Q78 80 80 66Q74 77 58 78Z" fill="#dde6f1"/><ellipse cx="50" cy="79" rx="11" ry="4" fill="#f3f6fa" stroke="#c9d6e6"/><ellipse cx="75" cy="80" rx="6" ry="3" fill="#f3f6fa" stroke="#c9d6e6"/><ellipse cx="74" cy="29" rx="4.5" ry="14" fill="#fff" stroke="#c9d6e6" transform="rotate(-12 74 29)"/><ellipse cx="84" cy="30" rx="4.5" ry="14" fill="#f1f4f9" stroke="#c9d6e6" transform="rotate(14 84 30)"/><ellipse cx="71" cy="17" rx="3" ry="4" fill="#222" transform="rotate(-12 71 17)"/><ellipse cx="87.5" cy="18" rx="3" ry="4" fill="#222" transform="rotate(14 87.5 18)"/><circle cx="78" cy="50" r="11" fill="#fff" stroke="#c9d6e6"/><circle cx="82" cy="48" r="2.2" fill="#2a2a2a"/><circle cx="88.5" cy="52" r="1.6" fill="#f29bb0"/><path d="M88 54l8-2M88 55.5l8 2" stroke="#9fb0c4" stroke-width=".9"/>`,
+b5:`<defs>${lg("gb5","#ffe27a","#f0a81c")}</defs><rect width="120" height="96" fill="url(#gb5)"/><path d="M4 84Q40 78 74 86" stroke="#6b4a2a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M22 26l-4-12 11 7zM58 26l4-12-11 7z" fill="#7a4c22"/><ellipse cx="40" cy="52" rx="24" ry="30" fill="#8a5a2b"/><ellipse cx="40" cy="66" rx="14" ry="12" fill="#c49660"/><path d="M33 61l3 3 3-3M41 65l3 3 3-3M35 71l3 3 3-3" stroke="#7a4a20" stroke-width="1.4" fill="none"/><circle cx="31" cy="40" r="10" fill="#ecd3a4"/><circle cx="49" cy="40" r="10" fill="#ecd3a4"/><circle cx="31" cy="40" r="6" fill="#ffc400"/><circle cx="49" cy="40" r="6" fill="#ffc400"/><circle cx="32" cy="40" r="3" fill="#111"/><circle cx="50" cy="40" r="3" fill="#111"/><path d="M40 45l-3 5h6z" fill="#e8892a"/><path d="M34 82l-2 4M38 82v5M44 82v5M48 82l2 4" stroke="#e8892a" stroke-width="2" stroke-linecap="round"/><path d="M56 40Q72 46 80 64" stroke="#14244a" stroke-width="2" stroke-dasharray="3 3" fill="none"/><path d="M106 80Q118 72 110 62" stroke="#8a909c" stroke-width="1.6" fill="none"/><ellipse cx="96" cy="78" rx="12" ry="8" fill="#9aa0ad"/><circle cx="86" cy="72" r="6" fill="#9aa0ad"/><circle cx="87" cy="65.5" r="3.5" fill="#c3c8d2"/><circle cx="83" cy="71" r="1.3" fill="#111"/><circle cx="80.4" cy="73.5" r="1.2" fill="#f29bb0"/><g fill="#3f9d3a"><path d="M76 96L80 68L84 96Z"/><path d="M88 96L93 72L97 96Z"/><path d="M100 96L104 70L108 96Z"/><path d="M110 96L116 74L119 96Z"/></g>`,
+b6:`<defs>${lg("gb6","#ebf8da","#b2dc88")}<clipPath id="cb6"><ellipse cx="96" cy="40" rx="14" ry="8" transform="rotate(25 96 40)"/></clipPath></defs><rect width="120" height="96" fill="url(#gb6)"/><path d="M-2 96Q8 50 64 44Q52 86-2 96Z" fill="#4fae3c"/><path d="M2 92Q28 64 60 47" stroke="#2f7d26" stroke-width="1.6" fill="none"/><g stroke="#151515" stroke-width="1.6" stroke-linecap="round"><path d="M27 64l-6-2M27 72h-7M27 79l-6 3M49 64l6-2M49 72h7M49 79l6 3"/></g><circle cx="38" cy="57" r="6.5" fill="#151515"/><circle cx="38" cy="71" r="13" fill="#e02a2a"/><path d="M38 58V84" stroke="#151515" stroke-width="1.8"/><g fill="#151515"><circle cx="31" cy="67" r="3"/><circle cx="45" cy="67" r="3"/><circle cx="31" cy="77" r="2.6"/><circle cx="45" cy="77" r="2.6"/></g><ellipse cx="32" cy="63" rx="3" ry="2" fill="#fff" opacity=".7"/><circle cx="35.5" cy="55" r="1.2" fill="#fff"/><circle cx="40.5" cy="55" r="1.2" fill="#fff"/><g fill="#fff" fill-opacity=".7" stroke="#8cc3e6" stroke-width="1.2"><ellipse cx="80" cy="20" rx="12" ry="5" transform="rotate(-20 80 20)"/><ellipse cx="88" cy="23" rx="10" ry="4" transform="rotate(10 88 23)"/></g><path d="M76 37l-3 8M81 38v8M85 37l3 7" stroke="#1b1b1b" stroke-width="1.4" stroke-linecap="round"/><ellipse cx="96" cy="40" rx="14" ry="8" transform="rotate(25 96 40)" fill="#ffd21f"/><g clip-path="url(#cb6)" fill="#1b1b1b"><rect x="88" y="20" width="4" height="40" transform="rotate(25 96 40)"/><rect x="96" y="20" width="4" height="40" transform="rotate(25 96 40)"/><rect x="104" y="20" width="5" height="40" transform="rotate(25 96 40)"/></g><path d="M107 47l7 5-8-1z" fill="#1b1b1b"/><ellipse cx="79" cy="32" rx="7" ry="6" fill="#1b1b1b"/><circle cx="69" cy="30" r="5.5" fill="#ffd21f"/><circle cx="67.5" cy="29" r="2.2" fill="#1b1b1b"/><path d="M66 26q-4-8-10-10M69 25q0-8 4-12" stroke="#1b1b1b" stroke-width="1.4" fill="none"/>`,
+b7:`<defs>${lg("gb7","#f8ecb0","#c3d468")}</defs><rect width="120" height="96" fill="url(#gb7)"/><g stroke="#a3bc52" stroke-width="3" stroke-linecap="round"><path d="M8 100L4 40M16 100L22 28M104 100L98 32M114 100L118 44"/></g><circle cx="36" cy="26" r="9" fill="#f08a24"/><circle cx="84" cy="26" r="9" fill="#e07a1a"/><circle cx="36" cy="26" r="4.5" fill="#fff"/><circle cx="84" cy="26" r="4.5" fill="#fff"/><path d="M60 18Q88 18 90 46Q90 70 60 80Q30 70 30 46Q32 18 60 18Z" fill="#f08a24"/><path d="M60 18Q88 18 90 46Q90 70 60 80Z" fill="#c9600f" opacity=".3"/><path d="M30 50Q36 60 45 62L37 67Q30 61 30 50Z" fill="#fff"/><path d="M90 50Q84 60 75 62L83 67Q90 61 90 50Z" fill="#eef2f8"/><path d="M44 58Q52 52 60 60Q68 52 76 58Q78 70 60 76Q42 70 44 58Z" fill="#fff"/><g fill="#1a1a1a"><path d="M60 20l-3 10 3 4 3-4z"/><path d="M48 22l2 10 4-1z"/><path d="M72 22l-2 10-4-1z"/><path d="M31 38l11 3-11 3z"/><path d="M89 38l-11 3 11 3z"/><path d="M32 50l9 1-8 3z"/><path d="M88 50l-9 1 8 3z"/></g><path d="M44 44q5-4 10 0q-5 3-10 0z" fill="#f5d33a" stroke="#1a1a1a" stroke-width="1.2"/><path d="M66 44q5-4 10 0q-5 3-10 0z" fill="#f5d33a" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="49" cy="44" r="1.6" fill="#1a1a1a"/><circle cx="71" cy="44" r="1.6" fill="#1a1a1a"/><path d="M55 59h10l-5 5z" fill="#d45a6a"/><path d="M60 64v4M60 68q-4 3-7 0M60 68q4 3 7 0" stroke="#1a1a1a" stroke-width="1.3" fill="none"/><g fill="#86ad3c"><path d="M22 100L28 58L33 100Z"/><path d="M84 100L92 54L95 100Z"/><path d="M68 100L72 72L77 100Z"/><path d="M40 100L44 74L49 100Z"/><path d="M100 100L106 64L110 100Z"/></g>`,
+b8:`<defs>${lg("gb8","#8fd3f0","#3f8fc2")}</defs><rect width="120" height="96" fill="url(#gb8)"/><g fill="#fff" opacity=".16"><path d="M18 0h12L14 58H6z"/><path d="M62 0h10L56 58h-8z"/></g><g fill="none" stroke="#fff" stroke-width="1.4" opacity=".8"><circle cx="96" cy="30" r="2.6"/><circle cx="100" cy="20" r="1.8"/><circle cx="95" cy="12" r="1.3"/></g><path d="M0 56Q30 50 60 54T120 52V96H0Z" fill="#e3cb93"/><g fill="#c9ae74"><circle cx="10" cy="70" r="1.6"/><circle cx="22" cy="86" r="1.4"/><circle cx="100" cy="88" r="1.8"/><circle cx="110" cy="62" r="1.4"/><circle cx="40" cy="92" r="1.2"/><circle cx="86" cy="92" r="1.5"/></g><ellipse cx="106" cy="78" rx="6" ry="3.5" fill="#a9a39a"/><ellipse cx="12" cy="80" rx="4" ry="2.6" fill="#b5afa6"/><path d="M32 72L18 63Q15 72 18 81Z" fill="#c4a56a"/><ellipse cx="62" cy="72" rx="33" ry="15" fill="#c9ab70"/><ellipse cx="62" cy="72" rx="27" ry="10.5" fill="#d8bd84"/><g fill="#b8975c"><circle cx="52" cy="70" r="2.4"/><circle cx="62" cy="76" r="2"/><circle cx="70" cy="68" r="2.2"/><circle cx="45" cy="76" r="1.6"/><circle cx="40" cy="68" r="1.6"/></g><g fill="#f0dfb4"><circle cx="57" cy="67" r="1.6"/><circle cx="66" cy="73" r="1.4"/><circle cx="48" cy="73" r="1.2"/></g><circle cx="80" cy="66" r="3.4" fill="#f5efe0"/><circle cx="85" cy="70.5" r="3.2" fill="#f5efe0"/><circle cx="80.6" cy="66" r="1.6" fill="#1a1a1a"/><circle cx="85.6" cy="70.5" r="1.5" fill="#1a1a1a"/><path d="M88 77q2 1 4-1" stroke="#7a5a2a" stroke-width="1.2" fill="none"/>`,
+b9:`<defs>${lg("gb9","#fde9f4","#f1b7d3")}</defs><rect width="120" height="96" fill="url(#gb9)"/><path d="M60 100Q56 84 60 66" stroke="#3f9d3a" stroke-width="4" fill="none"/><path d="M58 86q-14-4-18-14q14 0 18 14z" fill="#4fae3c"/><g fill="#fff" stroke="#e3d3e6" stroke-width="1">${PET}</g><circle cx="60" cy="48" r="10" fill="#ffc928"/><g fill="#e8a91a"><circle cx="57" cy="45" r="1.2"/><circle cx="63" cy="47" r="1.2"/><circle cx="59" cy="51" r="1.2"/><circle cx="64" cy="52" r="1"/></g><g stroke="#e6cf6a" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M76 37q-6-10-2-18M75 40q-12-2-15-11M77 42q-9 6-15 4M79 43q-3 8-10 11M84 38l7-5M84 41l7 4"/></g><ellipse cx="86" cy="32" rx="8" ry="7" fill="#fff4b0" stroke="#e6cf6a" stroke-width="1" transform="rotate(-30 86 32)"/><path d="M80 30q6 5 13-2M81 35q6 3 11-2" stroke="#ec7fa0" stroke-width="1.6" fill="none"/><ellipse cx="78" cy="40" rx="5" ry="4.5" fill="#fff4b0" stroke="#e6cf6a" stroke-width="1"/><circle cx="75.5" cy="39" r=".9" fill="#1a1a1a"/><circle cx="77.5" cy="42" r=".9" fill="#1a1a1a"/>`};
+const kScene=id=>`<svg viewBox="0 0 120 96" aria-hidden="true"><defs><clipPath id="kq${id}"><rect width="120" height="96" rx="12"/></clipPath></defs><g clip-path="url(#kq${id})">${SC[id]}</g></svg>`;
+const KQ='<svg viewBox="0 0 120 96" aria-hidden="true"><rect width="120" height="96" rx="12" fill="#14244a"/><text x="60" y="70" text-anchor="middle" fill="#ffd23f" style="font:800 60px Rubik,sans-serif">?</text></svg>';
+const CHK='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const K={cur:1,mode:"talk",sel:null,card:null,pick:[],qi:null,msg:"",lock:0,hint:0};
+const kst=()=>S.kr[K.cur]||(S.kr[K.cur]={th:0,seen:[],q:[],err:0});
+const kOpen=(st,i)=>st.seen.includes(i)||st.q.includes(i);
+function kRender(){const k=KR[K.cur-1],st=kst(),pair=K.sel!=null?KP[K.sel]:[];
+  $("#kpick").innerHTML=KR.map((x,i)=>{const s=S.kr[i+1]||{};return `<button type="button" class="pill" data-kc="${i+1}" aria-pressed="${K.cur===i+1}">Кросенс ${i+1}${s.th?" · "+esc(x.mid):""}</button>`}).join("");
+  let h="";for(let r=0;r<5;r++)for(let c=0;c<5;c++){
+    if(r%2===0&&c%2===0){const n=r/2*3+c/2+1,cell=k.c[n-1],hid=n===5&&!st.th,cls=["kc",n===5?"mid":"",pair.includes(n)||K.card===n?"on":"",K.pick.includes(n)?"pk":""].join(" ");
+      h+=`<button type="button" class="${cls}" data-k="${n}" aria-label="${n}. ${hid?"Прихована тема":esc(cell.t.replace(/\u00ad/g,""))}"><span class="kn">${n}</span>${hid?KQ:kScene(k.sc+n)}<span class="kt">${hid?"Яка тема?":esc(cell.t)}</span></button>`}
+    else if(r%2===0||c%2===0){const hz=r%2===0,a=hz?r/2*3+(c-1)/2+1:(r-1)/2*3+c/2+1,b=hz?a+1:a+3,i=KP.findIndex(([x,y])=>x===a&&y===b),dn=kOpen(st,i);
+      h+=`<div class="kx ${hz?"h":"v"}${dn?" done":""}"><button type="button" class="kl${dn?" done":""}${K.sel===i?" sel":""}" data-l="${i}" aria-label="Звʼязок між картинками ${a} і ${b}">${dn?CHK:"?"}</button></div>`}
+    else h+="<div></div>"}
+  $("#kgrid").innerHTML=h;$("#kside").innerHTML=kPanel(k,st)}
+function kCard(k){const c=k.c[K.card-1],g=KG[c.g];return `<div class="kbox"><p class="kq"><span class="kpair">${K.card}</span>${esc(c.t)}<span class="kchip" style="background:${g[1]}">${g[0]}</span></p><p>${fmt(c.f)}</p></div>`}
+function kPanel(k,st){
+  if(!st.th)return `<h3>Крок 1. Вгадай тему</h3><p>Роздивись вісім картинок. Що їх обʼєднує? Відповідь сховано в центральній клітинці.</p><div class="kopts">${shuffle(k.o.map((t,i)=>[t,i]),rng(K.cur*7)).map(([t,i])=>`<button type="button" data-ko="${i}">${esc(t)}</button>`).join("")}</div><p class="kmsg" id="kmsg" aria-live="polite"></p>${K.hint?`<div class="kbox"><p style="margin:0">${esc(k.h)}</p></div>`:'<button type="button" class="btn ghost" id="khint">Підказка</button>'}${K.card?kCard(k):""}`;
+  const sn=KP.filter((_,i)=>kOpen(st,i)).length;
+  let h=`<p class="alt" style="margin:0">Тема кросенсу</p><h3>${esc(k.nm)}</h3><div class="kmode" role="group" aria-label="Режим"><button type="button" data-km="talk" aria-pressed="${K.mode==="talk"}">Обговорюємо звʼязки</button><button type="button" data-km="quiz" aria-pressed="${K.mode==="quiz"}">Перевір себе</button></div>`;
+  if(K.mode==="talk"){
+    h+=`<p style="margin:0">Розкрито звʼязків: <b>${sn} з 12</b></p><div class="kbar"><i style="width:${sn/12*100}%"></i></div>`;
+    if(K.sel!=null){const[a,b]=KP[K.sel];
+      h+=`<div class="kbox"><p class="kq"><span class="kpair">${a}–${b}</span>Як повʼязані «${esc(k.c[a-1].t)}» і «${esc(k.c[b-1].t)}»?</p>${kOpen(st,K.sel)?`<p class="kans">${fmt(k.l[K.sel])}</p>`:'<p>Обговоріть, а тоді перевірте себе.</p><button type="button" class="btn" id="kshow" style="margin-top:10px">Показати звʼязок</button>'}</div>`}
+    else if(K.card)h+=kCard(k);
+    else h+=`<div class="kbox"><p style="margin:0">Натискай кружечки «?» між сусідніми картинками, щоб обговорити звʼязок, або саму картинку, щоб дізнатися про неї більше.</p></div>`;
+    h+=`<details class="kall"><summary>Усі звʼязки (для вчителя)</summary><ul>${KP.map(([a,b],i)=>`<li><b>${a}–${b}.</b> ${fmt(k.l[i])}</li>`).join("")}</ul></details>`}
+  else{const q=st.q.length;
+    h+=`<p style="margin:0">Знайдено: <b>${q} з 12</b> · помилок: <b>${st.err}</b></p><div class="kbar"><i style="width:${q/12*100}%"></i></div>`;
+    if(K.qi==null)h+=`<div class="kbox"><p class="kq">Усі 12 звʼязків знайдено!</p><p>${st.err?`Помилок: ${st.err}. Спробуй пройти без жодної.`:"Без жодної помилки — справжній майстер кросенсів!"}</p><button type="button" class="btn" id="krestart" style="margin-top:10px">Пройти ще раз</button></div>`;
+    else h+=`<p style="margin:12px 0 0">Прочитай опис і натисни дві сусідні картинки, про які він.</p><p class="kdesc">${esc(k.l[K.qi])}</p><p class="kmsg" aria-live="polite">${esc(K.msg)}</p>`}
+  return h}
+function kNext(){const st=kst(),rem=KP.map((_,i)=>i).filter(i=>!st.q.includes(i));K.qi=rem.length?rem[Math.floor(Math.random()*rem.length)]:null;K.pick=[]}
+const kFocus=()=>{if(innerWidth<900){const b=$("#kside .kbox")||$("#kside");b.scrollIntoView({behavior:RM?"auto":"smooth",block:"nearest"})}};
+function kTap(n){const st=kst();
+  if(!st.th||K.mode==="talk"){if(n===5&&!st.th){toast("Це і є загадка: обери тему в панелі кросенсу.");kFocus();return}
+    K.card=K.card===n?null:n;K.sel=null;tone("pop");kRender();kFocus();return}
+  if(K.lock||K.qi==null)return;
+  if(K.pick.includes(n)){K.pick=K.pick.filter(x=>x!==n);kRender();return}
+  K.pick.push(n);if(K.pick.length<2){tone("pop");K.msg="";kRender();return}
+  const[a,b]=K.pick.slice().sort((x,y)=>x-y),[pa,pb]=KP[K.qi];
+  if(a===pa&&b===pb){const li=K.qi;st.q.push(li);save();K.msg="Так! Саме ці дві картинки.";K.lock=1;tone("ok");kRender();burstAt($(`.kl[data-l="${li}"]`));badges();
+    setTimeout(()=>{K.lock=0;K.msg="";kNext();kRender();if(K.qi==null){burst(innerWidth/2,innerHeight*.4,120);toast("Кросенс розгадано повністю!")}},1100)}
+  else{st.err++;save();const adj=KP.some(([x,y])=>x===a&&y===b);K.msg=adj?"Не ця пара. Перечитай опис уважніше.":"Ці картинки не сусідні: звʼязки бувають лише між сусідами по горизонталі чи вертикалі.";K.pick=[];tone("bad");kRender();for(const m of[a,b])$(`.kc[data-k="${m}"]`).classList.add("bad")}}
+function kBind(){
+  $("#tokr").addEventListener("click",()=>$("#krosens").scrollIntoView({behavior:RM?"auto":"smooth"}));
+  $("#kpick").addEventListener("click",ev=>{const b=ev.target.closest("[data-kc]");if(!b)return;K.cur=+b.dataset.kc;K.sel=K.card=null;K.pick=[];K.hint=0;K.msg="";K.lock=0;if(K.mode==="quiz")kNext();kRender()});
+  $("#kgrid").addEventListener("click",ev=>{const c=ev.target.closest(".kc");if(c){kTap(+c.dataset.k);return}const l=ev.target.closest(".kl");if(!l)return;
+    if(!kst().th){toast("Спершу вгадай тему кросенсу.");tone("bad");kFocus();return}
+    if(K.mode==="quiz"){toast("У режимі «Перевір себе» натискай самі картинки.");return}
+    const i=+l.dataset.l;K.sel=K.sel===i?null:i;K.card=null;tone("pop");kRender();kFocus()});
+  $("#kside").addEventListener("click",ev=>{const t=ev.target,st=kst();let b;
+    if(b=t.closest("[data-ko]")){if(b.dataset.ko==="0"){st.th=1;save();tone("ok");K.card=null;kRender();const m=$('.kc[data-k="5"]');m.classList.add("rev");burstAt(m);toast("Тему вгадано! Тепер шукай звʼязки між сусідами.");badges()}
+      else{b.classList.remove("bad");void b.offsetWidth;b.classList.add("bad");tone("bad");$("#kmsg").textContent="Ні, подумай ще: подивись на всі вісім картинок разом."}}
+    else if(t.closest("#khint")){K.hint=1;kRender()}
+    else if(t.closest("#kshow")){if(!st.seen.includes(K.sel))st.seen.push(K.sel);save();tone("ok");kRender();if(KP.every((_,i)=>kOpen(st,i)))toast("Усі 12 звʼязків розкрито!")}
+    else if(b=t.closest("[data-km]")){K.mode=b.dataset.km;K.sel=K.card=null;K.pick=[];K.msg="";K.lock=0;if(K.mode==="quiz")kNext();kRender()}
+    else if(t.closest("#krestart")){st.q=[];st.err=0;save();K.msg="";kNext();kRender()}})}
+
+/* ---------- маршрут ---------- */
+function route(){const m=/^#day-(\d+)$/.exec(location.hash);if(m){const n=+m[1];if(n>=1&&n<=24&&unl(n))go(n)}else if(!$("#ov").hidden)closeCard()}
+
+/* ---------- події ---------- */
+function bind(){
+  $("#cal").addEventListener("click",ev=>{const b=ev.target.closest(".door");if(b)openDoor(b,+b.dataset.n)});
+  $("#chips").addEventListener("click",ev=>{const b=ev.target.closest("[data-f]");if(!b)return;F=b.dataset.f;chips();grid()});
+  $("#sortbtn").addEventListener("click",()=>{S.sort=S.sort==="num"?"cal":"num";save();tools();grid()});
+  $("#teach").addEventListener("click",()=>{S.teacher=!S.teacher;save();tools();hint();grid();match();chainPick();toast(S.teacher?"Режим вчителя: усі дні відкрито.":"Режим вчителя вимкнено: дні відкриваються за датою.")});
+  $("#snd").addEventListener("click",()=>{S.sound=!S.sound;save();tools();tone("pop")});
+  const lines=["Маленькі молекулярні працівники, від яких залежить велике життя!","Ферменти прискорюють реакції в мільйони разів і не витрачаються.","Кожен фермент — білок зі своєю унікальною формою.","Назви більшості ферментів закінчуються на «-аза»."];let li=0;
+  $("#frogbtn").addEventListener("click",()=>{const op=D.filter(e=>S.open.includes(e.n));let t;
+    if(op.length&&Math.random()<.7){const e=op[Math.floor(Math.random()*op.length)];t=`${e.nm}: ${e.fa}`}else t=lines[li++%lines.length];
+    $("#say").textContent=t;toast(t);tone("pop")});
+  $("#match").addEventListener("click",ev=>{const b=ev.target.closest(".mb");if(b)mtap(b);if(ev.target.closest("#mnew"))match()});
+  $("#cpick").addEventListener("click",ev=>{const b=ev.target.closest("[data-c]");if(!b||b.disabled)return;CS.id=b.dataset.c;chainPick()});
+  $("#chain").addEventListener("click",ev=>{const b=ev.target.closest(".cb");if(b)ctap(b)});
+  $("#cert").addEventListener("input",ev=>{if(ev.target.id==="nm"){S.name=ev.target.value;save();$("#cname").textContent=S.name||"Юний біохімік"}});
+  $("#q").addEventListener("input",ev=>{const v=ev.target.value.trim().toLowerCase();$$("#tbl tbody tr").forEach(r=>{r.hidden=!!v&&!r.textContent.toLowerCase().includes(v)})});
+  $("#tabs").addEventListener("click",ev=>{const b=ev.target.closest("[data-t]");if(b)setTab(+b.dataset.t)});
+  $("#prevt").addEventListener("click",()=>{if(tab)setTab(tab-1)});
+  $("#nextt").addEventListener("click",()=>{if(tab<5)setTab(tab+1);else if(cur<24&&unl(cur+1))go(cur+1);else closeCard()});
+  $("#ov").addEventListener("click",ev=>{if(ev.target.id==="ov")closeCard();if(ev.target.closest("#xb"))closeCard();if(ev.target.closest("#pd"))cur>1?go(cur-1):toast("Це перший день календаря.");if(ev.target.closest("#nd"))cur<24?go(cur+1):toast("Це останній день календаря.")});
+  $("#pane").addEventListener("click",ev=>{const t=ev.target;let b;
+    if(b=t.closest(".sb"))react(+b.dataset.i);
+    else if(b=t.closest(".qo button"))answer(b);
+    else if(t.closest("#reveal")){$("#ta").hidden=false;t.closest("#reveal").remove()}
+    else if(b=t.closest("[data-ph]")){$("#ph").value=b.dataset.ph;labUpd()}
+    else if(b=t.closest("[data-t]")){$("#tc").value=b.dataset.t;labUpd()}});
+  $("#pane").addEventListener("input",ev=>{if(ev.target.type==="range")labUpd()});
+  document.addEventListener("click",ev=>{const b=ev.target.closest("[data-go]");if(b)go(+b.dataset.go)});
+  document.addEventListener("keydown",ev=>{if($("#ov").hidden)return;
+    if(ev.key==="Escape"){closeCard();return}
+    if(/INPUT|TEXTAREA/.test(ev.target.tagName))return;
+    if(ev.key==="ArrowRight"&&tab<5)setTab(tab+1);if(ev.key==="ArrowLeft"&&tab>0)setTab(tab-1);
+    if(ev.key==="Tab"){const f=$$("#card button:not([disabled]),#card input");const a=f[0],z=f[f.length-1];if(ev.shiftKey&&document.activeElement===a){ev.preventDefault();z.focus()}else if(!ev.shiftKey&&document.activeElement===z){ev.preventDefault();a.focus()}}});
+  addEventListener("hashchange",route)}
+
+/* ---------- старт ---------- */
+function start(data){
+  let saved=null;try{saved=JSON.parse(localStorage.getItem(KEY)||"null")}catch(_){}
+  const src=data&&Array.isArray(data.open)?data:saved;if(src)for(const k of Object.keys(S))if(k in src)S[k]=src[k];
+  $("#frogbtn").innerHTML=frog("0 0 240 252");$("#tfrog").innerHTML=frog("26 8 190 190");
+  chips();tools();hint();grid();stats();match();chainPick();badges();cert();table();bind();kBind();kRender();sizeFx();snow();
+  window.claude?.hot?.snapshot?.(()=>S);route()}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
