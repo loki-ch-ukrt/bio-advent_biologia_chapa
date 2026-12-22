@@ -1,1 +1,5 @@
-# bio-advent_biologia_chapa
+# Біоадвенткалендар ферментативного каталізу
+
+Інтерактивний біологічний адвент-календар: 24 ферменти та два біокросенси.
+
+Сайт: https://loki-ch-ukrt.github.io/bio-advent_biologia_chapa/
